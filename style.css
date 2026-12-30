@@ -224,3 +224,12 @@ footer{margin-top:clamp(90px,10vw,160px);padding-top:22px;padding-bottom:28px;bo
 @media (max-width:1000px){#hud{left:var(--side);top:66px;max-width:calc(100% - 2*var(--side))}#hud .hint{display:none}.walking #stage{height:72svh}}
 @media(min-width:1001px){.walking #ledger{grid-column:2;align-self:end}}
 .walking #walk{display:none}
+
+/* resource links */
+#rail .outs{margin-top:auto;display:flex;flex-direction:column;gap:2px}#rail .outs .out{margin:0;color:var(--teal)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;pointer-events:auto}
+.links a{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;font-size:.92rem;font-weight:500;text-shadow:none;transition:border-color .2s,color .2s}
+.links a:first-child{background:var(--ink);border-color:var(--ink);color:#fff}
+.links a:hover{border-color:var(--teal);color:var(--teal)}.links a:first-child:hover{background:var(--teal);border-color:var(--teal);color:#fff}
+.links svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:1000px){#rail .outs{flex-direction:row;gap:18px;margin:0}}

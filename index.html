@@ -14,7 +14,7 @@
 <nav id="rail" aria-label="Sections">
  <a class="mark" href="#task">DunphyBench</a>
  <a href="#task"><b>01</b>Task</a><a href="#benchmark"><b>02</b>Benchmark</a><a href="#finding"><b>03</b>Finding</a><a href="#diagnosis"><b>04</b>Diagnosis</a><a href="#memento"><b>05</b>MeMento</a><a href="#recordings"><b>06</b>Recordings</a>
- <a class="out" href="https://huggingface.co/datasets/bx6d/dunphybench-eval">Dataset</a>
+ <span class="outs"><a class="out" href="https://github.com/dunphy-bench/DunphyBench">Code</a><a class="out" href="https://huggingface.co/datasets/bx6d/dunphybench-eval">Data</a><a class="out" href="https://huggingface.co/datasets/bx6d/dunphybench-agent-runs">Traces</a></span>
 </nav>
 
 <header id="task">
@@ -25,6 +25,7 @@
   <h1>Toward Long-Horizon Embodied Decision-Making with <em>Multimodal Memory Management</em></h1>
   <p class="lede">Tour twenty houses, pick the one that meets all seven requirements. The best models manage 60%. Humans reach 95%.</p>
   <ul class="stats"><li><b>1,200</b>steps</li><li><b>18,000</b>sessions</li></ul>
+  <nav class="links" aria-label="Resources"><a href="https://github.com/dunphy-bench/DunphyBench"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg>Code</a><a href="https://huggingface.co/datasets/bx6d/dunphybench-eval"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>Data</a><a href="https://huggingface.co/datasets/bx6d/dunphybench-agent-runs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M6 15l4-5 4 3 4-7"/></svg>Traces</a></nav>
  </div>
  <aside id="ledger" aria-label="Your judgments, one per house and requirement">
   <div class="ledger-head"><p id="reply" aria-live="polite">Click a house to check it.</p></div>
@@ -125,6 +126,6 @@
  <table id="runs" class="table runs"></table>
 </section>
 </main>
-<footer>DunphyBench. Houses from ProcTHOR-10K (AI2, Apache 2.0). <a href="https://huggingface.co/datasets/bx6d/dunphybench-eval">Eval dataset</a>. Results from the <a href="https://huggingface.co/datasets/bx6d/dunphybench-agent-runs">agent runs</a>. Chakra Petch, OFL.</footer>
+<footer>DunphyBench. <a href="https://github.com/dunphy-bench/DunphyBench">Code</a>, <a href="https://huggingface.co/datasets/bx6d/dunphybench-eval">eval data</a> and <a href="https://huggingface.co/datasets/bx6d/dunphybench-agent-runs">agent traces</a>. Houses from ProcTHOR-10K (AI2, Apache 2.0). Chakra Petch, OFL.</footer>
 <noscript><p class="noscript">Enable JavaScript to explore the houses, results and recordings.</p></noscript>
 </body></html>
