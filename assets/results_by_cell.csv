@@ -1,0 +1,721 @@
+model,memory,tools,track,tier,sessions,correct,accuracy,mean_sat_ratio,mean_steps,mean_houses_visited,tool_calls_per_session,parse_errors_per_step
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),sketchpad + retriever,explicit,easy,25,25,1.0,1.0,161.2,18.8,1.44,0.00149
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),none,explicit,easy,25,24,0.96,0.9657,81.6,18.64,0.0,0.00784
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),retriever,explicit,easy,25,25,1.0,1.0,76.4,18.6,0.0,0.00105
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),sketchpad,explicit,easy,25,25,1.0,1.0,149.7,19.72,2.32,0.00214
+Qwen3.8-Flash-Next (FP8),text (Recent-50),sketchpad + retriever,explicit,easy,25,25,1.0,1.0,97.2,19.2,1.52,0.00865
+Qwen3.8-Flash-Next (FP8),text (Recent-50),none,explicit,easy,25,23,0.92,0.9314,80.3,19.72,0.0,0.0005
+Qwen3.8-Flash-Next (FP8),text (Recent-50),retriever,explicit,easy,25,22,0.88,0.8971,101.6,19.52,0.12,0.00118
+Qwen3.8-Flash-Next (FP8),text (Recent-50),sketchpad,explicit,easy,25,25,1.0,1.0,111.9,19.16,1.84,0.00572
+Qwen3.8-Flash-Next (FP8),none,sketchpad + retriever,explicit,easy,25,23,0.92,0.9257,315.0,20.0,8.04,0.00013
+Qwen3.8-Flash-Next (FP8),none,none,explicit,easy,25,5,0.2,0.2972,136.2,19.2,0.0,0.00059
+Qwen3.8-Flash-Next (FP8),none,retriever,explicit,easy,25,11,0.44,0.5029,203.0,19.12,1.68,0.00059
+Qwen3.8-Flash-Next (FP8),none,sketchpad,explicit,easy,25,19,0.76,0.7771,216.1,19.96,4.2,0.00019
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),sketchpad + retriever,explicit,hard,25,6,0.24,0.7143,423.9,18.36,2.44,0.00066
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),none,explicit,hard,25,5,0.2,0.6971,310.0,17.8,0.0,0.00503
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),retriever,explicit,hard,25,6,0.24,0.7143,380.1,18.92,0.04,0.00032
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),sketchpad,explicit,hard,25,6,0.24,0.7143,422.0,19.32,2.48,0.00104
+Qwen3.8-Flash-Next (FP8),text (Recent-50),sketchpad + retriever,explicit,hard,25,8,0.32,0.7486,376.7,17.84,4.2,0.01837
+Qwen3.8-Flash-Next (FP8),text (Recent-50),none,explicit,hard,25,7,0.28,0.7371,410.2,18.96,0.0,0.00215
+Qwen3.8-Flash-Next (FP8),text (Recent-50),retriever,explicit,hard,25,9,0.36,0.76,413.6,19.4,0.2,0.00058
+Qwen3.8-Flash-Next (FP8),text (Recent-50),sketchpad,explicit,hard,25,6,0.24,0.7143,364.0,18.28,3.4,0.00659
+Qwen3.8-Flash-Next (FP8),none,sketchpad + retriever,explicit,hard,25,11,0.44,0.7828,547.6,19.2,14.36,0.00029
+Qwen3.8-Flash-Next (FP8),none,none,explicit,hard,25,4,0.16,0.6628,350.6,17.96,0.0,0.00125
+Qwen3.8-Flash-Next (FP8),none,retriever,explicit,hard,25,8,0.32,0.7371,399.0,17.36,1.44,0.0003
+Qwen3.8-Flash-Next (FP8),none,sketchpad,explicit,hard,25,5,0.2,0.7143,579.1,19.16,11.52,0.00145
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),sketchpad + retriever,explicit,medium,25,16,0.64,0.7829,147.8,19.2,2.12,0.00244
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),none,explicit,medium,25,18,0.72,0.8171,129.0,17.72,0.0,0.00279
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),retriever,explicit,medium,25,17,0.68,0.7943,133.6,19.36,0.04,0.0003
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),sketchpad,explicit,medium,25,18,0.72,0.8286,154.1,18.32,1.52,0.00078
+Qwen3.8-Flash-Next (FP8),text (Recent-50),sketchpad + retriever,explicit,medium,25,19,0.76,0.8514,152.9,19.88,2.64,0.01047
+Qwen3.8-Flash-Next (FP8),text (Recent-50),none,explicit,medium,25,17,0.68,0.8,112.4,19.32,0.0,0.00249
+Qwen3.8-Flash-Next (FP8),text (Recent-50),retriever,explicit,medium,25,16,0.64,0.7829,141.0,17.92,0.16,0.00085
+Qwen3.8-Flash-Next (FP8),text (Recent-50),sketchpad,explicit,medium,25,20,0.8,0.8857,224.6,18.84,2.52,0.00232
+Qwen3.8-Flash-Next (FP8),none,sketchpad + retriever,explicit,medium,25,20,0.8,0.8857,335.3,19.68,11.12,0.00012
+Qwen3.8-Flash-Next (FP8),none,none,explicit,medium,25,3,0.12,0.4057,149.2,19.12,0.0,0.00295
+Qwen3.8-Flash-Next (FP8),none,retriever,explicit,medium,25,2,0.08,0.4057,237.3,19.36,2.4,0.00017
+Qwen3.8-Flash-Next (FP8),none,sketchpad,explicit,medium,25,14,0.56,0.72,413.6,19.48,8.44,0.00058
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),sketchpad + retriever,implicit,easy,25,19,0.76,0.7943,196.3,19.4,2.24,0.0053
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),none,implicit,easy,25,18,0.72,0.76,151.3,18.6,0.0,0.00159
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),retriever,implicit,easy,25,18,0.72,0.7486,143.5,18.8,0.12,0.00056
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),sketchpad,implicit,easy,25,19,0.76,0.7943,211.7,17.92,2.56,0.00359
+Qwen3.8-Flash-Next (FP8),text (Recent-50),sketchpad + retriever,implicit,easy,25,19,0.76,0.7943,226.5,19.2,2.24,0.0083
+Qwen3.8-Flash-Next (FP8),text (Recent-50),none,implicit,easy,25,18,0.72,0.7486,166.1,18.56,0.0,0.00361
+Qwen3.8-Flash-Next (FP8),text (Recent-50),retriever,implicit,easy,25,20,0.8,0.8286,171.5,19.64,0.2,0.00187
+Qwen3.8-Flash-Next (FP8),text (Recent-50),sketchpad,implicit,easy,25,20,0.8,0.8114,238.6,18.88,2.36,0.00738
+Qwen3.8-Flash-Next (FP8),none,sketchpad + retriever,implicit,easy,25,16,0.64,0.6686,212.6,19.28,7.2,0.00056
+Qwen3.8-Flash-Next (FP8),none,none,implicit,easy,25,6,0.24,0.32,201.7,18.52,0.0,0.00059
+Qwen3.8-Flash-Next (FP8),none,retriever,implicit,easy,25,12,0.48,0.5372,236.9,17.64,1.08,0.00034
+Qwen3.8-Flash-Next (FP8),none,sketchpad,implicit,easy,25,17,0.68,0.7143,217.0,17.96,5.8,0.00018
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),sketchpad + retriever,implicit,hard,25,3,0.12,0.6914,558.2,18.76,2.72,0.001
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),none,implicit,hard,25,6,0.24,0.72,546.0,18.92,0.0,0.00264
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),retriever,implicit,hard,25,4,0.16,0.7314,408.2,17.68,0.2,0.00069
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),sketchpad,implicit,hard,25,7,0.28,0.76,646.3,18.56,2.44,0.0008
+Qwen3.8-Flash-Next (FP8),text (Recent-50),sketchpad + retriever,implicit,hard,25,6,0.24,0.72,507.7,16.8,1.96,0.00859
+Qwen3.8-Flash-Next (FP8),text (Recent-50),none,implicit,hard,25,5,0.2,0.72,645.1,19.08,0.0,0.00217
+Qwen3.8-Flash-Next (FP8),text (Recent-50),retriever,implicit,hard,25,6,0.24,0.7543,512.9,17.76,0.12,0.00047
+Qwen3.8-Flash-Next (FP8),text (Recent-50),sketchpad,implicit,hard,25,7,0.28,0.7429,656.6,18.44,2.76,0.00366
+Qwen3.8-Flash-Next (FP8),none,sketchpad + retriever,implicit,hard,25,7,0.28,0.7771,478.5,18.72,9.52,0.00033
+Qwen3.8-Flash-Next (FP8),none,none,implicit,hard,25,4,0.16,0.7086,437.2,15.0,0.0,0.00064
+Qwen3.8-Flash-Next (FP8),none,retriever,implicit,hard,25,2,0.08,0.6914,434.7,14.68,0.8,0.00037
+Qwen3.8-Flash-Next (FP8),none,sketchpad,implicit,hard,25,7,0.28,0.7714,415.6,16.28,8.48,0.00048
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),sketchpad + retriever,implicit,medium,25,15,0.6,0.76,294.3,19.12,2.52,0.00136
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),none,implicit,medium,25,9,0.36,0.6229,240.7,18.72,0.0,0.00332
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),retriever,implicit,medium,25,12,0.48,0.6857,224.1,19.6,0.2,0.00089
+Qwen3.8-Flash-Next (FP8),multimodal (Recent-50),sketchpad,implicit,medium,25,12,0.48,0.6914,303.4,18.76,1.72,0.00356
+Qwen3.8-Flash-Next (FP8),text (Recent-50),sketchpad + retriever,implicit,medium,25,14,0.56,0.7429,318.3,18.92,3.56,0.00792
+Qwen3.8-Flash-Next (FP8),text (Recent-50),none,implicit,medium,25,14,0.56,0.7372,259.3,18.64,0.0,0.0017
+Qwen3.8-Flash-Next (FP8),text (Recent-50),retriever,implicit,medium,25,13,0.52,0.7143,284.4,19.36,0.64,0.00183
+Qwen3.8-Flash-Next (FP8),text (Recent-50),sketchpad,implicit,medium,25,12,0.48,0.6972,321.2,18.4,2.56,0.00299
+Qwen3.8-Flash-Next (FP8),none,sketchpad + retriever,implicit,medium,25,17,0.68,0.8,345.4,19.0,9.68,0.00023
+Qwen3.8-Flash-Next (FP8),none,none,implicit,medium,25,5,0.2,0.52,231.2,18.0,0.0,0.00104
+Qwen3.8-Flash-Next (FP8),none,retriever,implicit,medium,25,7,0.28,0.56,277.9,19.08,1.4,0.0
+Qwen3.8-Flash-Next (FP8),none,sketchpad,implicit,medium,25,18,0.72,0.8114,280.9,19.48,7.12,0.00157
+GLM-4.6V (FP8),multimodal (Recent-50),sketchpad + retriever,explicit,easy,25,8,0.32,0.3886,650.6,20.0,0.6,0.00406
+GLM-4.6V (FP8),multimodal (Recent-50),none,explicit,easy,25,12,0.48,0.5429,309.6,20.0,0.0,0.00052
+GLM-4.6V (FP8),multimodal (Recent-50),retriever,explicit,easy,25,7,0.28,0.36,452.3,20.0,0.32,0.0
+GLM-4.6V (FP8),multimodal (Recent-50),sketchpad,explicit,easy,25,5,0.2,0.2857,587.0,20.0,0.28,0.00014
+GLM-4.6V (FP8),text (Recent-50),sketchpad + retriever,explicit,easy,25,5,0.2,0.2915,695.1,20.0,0.36,6e-05
+GLM-4.6V (FP8),text (Recent-50),none,explicit,easy,25,9,0.36,0.4286,454.7,20.0,0.0,0.0
+GLM-4.6V (FP8),text (Recent-50),retriever,explicit,easy,25,9,0.36,0.4343,500.1,20.0,0.24,0.0
+GLM-4.6V (FP8),text (Recent-50),sketchpad,explicit,easy,25,8,0.32,0.3943,708.4,20.0,0.48,0.00051
+GLM-4.6V (FP8),none,sketchpad + retriever,explicit,easy,25,2,0.08,0.1772,908.8,20.0,1.76,9e-05
+GLM-4.6V (FP8),none,none,explicit,easy,25,3,0.12,0.2172,752.3,20.0,0.0,0.00011
+GLM-4.6V (FP8),none,retriever,explicit,easy,25,2,0.08,0.1543,795.4,19.04,0.24,0.0
+GLM-4.6V (FP8),none,sketchpad,explicit,easy,25,3,0.12,0.2057,810.2,20.0,2.6,0.0
+GLM-4.6V (FP8),multimodal (Recent-50),sketchpad + retriever,explicit,hard,25,5,0.2,0.6971,804.0,20.0,0.12,0.0
+GLM-4.6V (FP8),multimodal (Recent-50),none,explicit,hard,25,4,0.16,0.68,660.0,20.0,0.0,0.0
+GLM-4.6V (FP8),multimodal (Recent-50),retriever,explicit,hard,25,3,0.12,0.6743,689.5,20.0,0.12,6e-05
+GLM-4.6V (FP8),multimodal (Recent-50),sketchpad,explicit,hard,25,5,0.2,0.6971,872.2,20.0,0.52,5e-05
+GLM-4.6V (FP8),text (Recent-50),sketchpad + retriever,explicit,hard,25,4,0.16,0.6628,851.6,19.96,0.24,0.00023
+GLM-4.6V (FP8),text (Recent-50),none,explicit,hard,25,4,0.16,0.6857,621.3,20.0,0.0,0.0
+GLM-4.6V (FP8),text (Recent-50),retriever,explicit,hard,25,3,0.12,0.6514,686.7,20.0,0.2,0.0
+GLM-4.6V (FP8),text (Recent-50),sketchpad,explicit,hard,25,4,0.16,0.6914,778.3,20.0,0.52,0.0
+GLM-4.6V (FP8),none,sketchpad + retriever,explicit,hard,25,4,0.16,0.68,906.2,19.96,2.76,0.00026
+GLM-4.6V (FP8),none,none,explicit,hard,25,4,0.16,0.6628,774.4,18.12,0.0,0.0001
+GLM-4.6V (FP8),none,retriever,explicit,hard,25,4,0.16,0.6571,870.9,19.92,0.72,0.00014
+GLM-4.6V (FP8),none,sketchpad,explicit,hard,25,4,0.16,0.6857,914.4,20.0,2.76,4e-05
+GLM-4.6V (FP8),multimodal (Recent-50),sketchpad + retriever,explicit,medium,25,5,0.2,0.4857,698.4,20.0,0.24,0.0
+GLM-4.6V (FP8),multimodal (Recent-50),none,explicit,medium,25,7,0.28,0.5429,398.5,20.0,0.0,0.0
+GLM-4.6V (FP8),multimodal (Recent-50),retriever,explicit,medium,25,7,0.28,0.5429,473.8,20.0,0.08,0.00051
+GLM-4.6V (FP8),multimodal (Recent-50),sketchpad,explicit,medium,25,6,0.24,0.5086,657.2,20.0,0.24,0.00085
+GLM-4.6V (FP8),text (Recent-50),sketchpad + retriever,explicit,medium,25,3,0.12,0.4114,714.9,20.0,0.12,0.00011
+GLM-4.6V (FP8),text (Recent-50),none,explicit,medium,25,6,0.24,0.5086,421.1,20.0,0.0,0.0
+GLM-4.6V (FP8),text (Recent-50),retriever,explicit,medium,25,4,0.16,0.4686,506.3,20.0,0.44,0.00901
+GLM-4.6V (FP8),text (Recent-50),sketchpad,explicit,medium,25,4,0.16,0.4514,677.2,20.0,0.4,0.00024
+GLM-4.6V (FP8),none,sketchpad + retriever,explicit,medium,25,1,0.04,0.3771,882.2,20.0,2.08,9e-05
+GLM-4.6V (FP8),none,none,explicit,medium,25,1,0.04,0.3771,786.6,20.0,0.0,0.0
+GLM-4.6V (FP8),none,retriever,explicit,medium,25,1,0.04,0.3829,742.4,19.32,0.4,5e-05
+GLM-4.6V (FP8),none,sketchpad,explicit,medium,25,2,0.08,0.4,793.2,20.0,2.72,5e-05
+GLM-4.6V (FP8),multimodal (Recent-50),sketchpad + retriever,implicit,easy,25,7,0.28,0.3486,533.9,20.0,0.68,0.00015
+GLM-4.6V (FP8),multimodal (Recent-50),none,implicit,easy,25,6,0.24,0.3143,249.9,19.68,0.0,0.0
+GLM-4.6V (FP8),multimodal (Recent-50),retriever,implicit,easy,25,7,0.28,0.36,352.0,19.68,0.52,0.0
+GLM-4.6V (FP8),multimodal (Recent-50),sketchpad,implicit,easy,25,6,0.24,0.3143,419.5,20.0,0.6,0.0001
+GLM-4.6V (FP8),text (Recent-50),sketchpad + retriever,implicit,easy,25,6,0.24,0.3315,640.0,20.0,0.76,0.00025
+GLM-4.6V (FP8),text (Recent-50),none,implicit,easy,25,8,0.32,0.3829,346.2,20.0,0.0,0.0
+GLM-4.6V (FP8),text (Recent-50),retriever,implicit,easy,25,6,0.24,0.3257,423.1,19.68,0.24,0.0
+GLM-4.6V (FP8),text (Recent-50),sketchpad,implicit,easy,25,9,0.36,0.4286,588.8,20.0,0.64,0.00027
+GLM-4.6V (FP8),none,sketchpad + retriever,implicit,easy,25,2,0.08,0.1772,968.1,19.96,1.52,0.0
+GLM-4.6V (FP8),none,none,implicit,easy,25,1,0.04,0.1486,563.6,19.4,0.0,0.0
+GLM-4.6V (FP8),none,retriever,implicit,easy,25,2,0.08,0.1657,566.8,19.36,0.72,0.0
+GLM-4.6V (FP8),none,sketchpad,implicit,easy,25,2,0.08,0.1657,903.8,20.0,1.44,0.0
+GLM-4.6V (FP8),multimodal (Recent-50),sketchpad + retriever,implicit,hard,25,2,0.08,0.6743,866.5,20.0,0.36,0.0006
+GLM-4.6V (FP8),multimodal (Recent-50),none,implicit,hard,25,3,0.12,0.6857,567.9,19.92,0.0,7e-05
+GLM-4.6V (FP8),multimodal (Recent-50),retriever,implicit,hard,25,3,0.12,0.68,678.1,20.0,0.28,0.0
+GLM-4.6V (FP8),multimodal (Recent-50),sketchpad,implicit,hard,25,3,0.12,0.6571,898.2,20.0,0.84,0.00045
+GLM-4.6V (FP8),text (Recent-50),sketchpad + retriever,implicit,hard,25,4,0.16,0.6971,868.9,20.0,0.44,0.00115
+GLM-4.6V (FP8),text (Recent-50),none,implicit,hard,25,3,0.12,0.6857,710.5,20.0,0.0,0.0
+GLM-4.6V (FP8),text (Recent-50),retriever,implicit,hard,25,3,0.12,0.6914,751.9,20.0,0.28,0.0
+GLM-4.6V (FP8),text (Recent-50),sketchpad,implicit,hard,25,4,0.16,0.6914,1001.5,20.0,0.44,0.0
+GLM-4.6V (FP8),none,sketchpad + retriever,implicit,hard,25,2,0.08,0.6743,1061.1,20.0,1.16,0.0
+GLM-4.6V (FP8),none,none,implicit,hard,25,0,0.0,0.64,771.6,19.44,0.0,0.0
+GLM-4.6V (FP8),none,retriever,implicit,hard,25,2,0.08,0.6571,837.9,19.6,0.64,5e-05
+GLM-4.6V (FP8),none,sketchpad,implicit,hard,25,2,0.08,0.6457,1031.8,20.0,1.72,8e-05
+GLM-4.6V (FP8),multimodal (Recent-50),sketchpad + retriever,implicit,medium,25,3,0.12,0.44,731.4,20.0,0.48,0.00066
+GLM-4.6V (FP8),multimodal (Recent-50),none,implicit,medium,25,5,0.2,0.5029,456.0,20.0,0.0,9e-05
+GLM-4.6V (FP8),multimodal (Recent-50),retriever,implicit,medium,25,6,0.24,0.5143,460.6,20.0,0.2,0.0
+GLM-4.6V (FP8),multimodal (Recent-50),sketchpad,implicit,medium,25,5,0.2,0.4743,700.5,20.0,0.56,6e-05
+GLM-4.6V (FP8),text (Recent-50),sketchpad + retriever,implicit,medium,25,3,0.12,0.44,753.7,20.0,0.2,0.00021
+GLM-4.6V (FP8),text (Recent-50),none,implicit,medium,25,3,0.12,0.4457,537.4,20.0,0.0,0.0
+GLM-4.6V (FP8),text (Recent-50),retriever,implicit,medium,25,2,0.08,0.4,666.0,20.0,0.2,6e-05
+GLM-4.6V (FP8),text (Recent-50),sketchpad,implicit,medium,25,4,0.16,0.4914,881.6,20.0,0.32,5e-05
+GLM-4.6V (FP8),none,sketchpad + retriever,implicit,medium,25,3,0.12,0.4514,956.9,20.0,1.28,0.0
+GLM-4.6V (FP8),none,none,implicit,medium,25,4,0.16,0.4857,696.4,19.28,0.0,0.0
+GLM-4.6V (FP8),none,retriever,implicit,medium,25,2,0.08,0.4172,735.5,19.92,0.6,0.0
+GLM-4.6V (FP8),none,sketchpad,implicit,medium,25,3,0.12,0.4514,947.7,20.0,1.52,4e-05
+Gemma-4-31B,multimodal (Recent-50),sketchpad + retriever,explicit,easy,25,21,0.84,0.8571,351.0,20.0,4.4,0.0
+Gemma-4-31B,multimodal (Recent-50),none,explicit,easy,25,16,0.64,0.6857,292.8,20.0,0.0,0.00014
+Gemma-4-31B,multimodal (Recent-50),retriever,explicit,easy,25,21,0.84,0.8514,325.7,20.0,2.88,0.00012
+Gemma-4-31B,multimodal (Recent-50),sketchpad,explicit,easy,25,18,0.72,0.76,276.1,20.0,4.48,0.0
+Gemma-4-31B,text (Recent-50),sketchpad + retriever,explicit,easy,25,19,0.76,0.7943,366.4,19.56,4.52,0.00033
+Gemma-4-31B,text (Recent-50),none,explicit,easy,25,17,0.68,0.7143,262.9,20.0,0.0,0.0
+Gemma-4-31B,text (Recent-50),retriever,explicit,easy,25,21,0.84,0.8629,392.8,20.0,1.24,0.00061
+Gemma-4-31B,text (Recent-50),sketchpad,explicit,easy,25,20,0.8,0.8286,254.4,20.0,2.52,0.0
+Gemma-4-31B,none,sketchpad + retriever,explicit,easy,25,19,0.76,0.7943,507.4,20.0,8.36,0.00079
+Gemma-4-31B,none,none,explicit,easy,25,3,0.12,0.2286,623.9,20.0,0.0,0.0
+Gemma-4-31B,none,retriever,explicit,easy,25,10,0.4,0.48,725.9,20.0,12.96,0.00022
+Gemma-4-31B,none,sketchpad,explicit,easy,25,13,0.52,0.56,499.3,20.0,4.64,0.00024
+Gemma-4-31B,multimodal (Recent-50),sketchpad + retriever,explicit,hard,25,9,0.36,0.7543,484.4,20.0,8.12,0.00017
+Gemma-4-31B,multimodal (Recent-50),none,explicit,hard,25,7,0.28,0.72,422.5,20.0,0.0,0.00047
+Gemma-4-31B,multimodal (Recent-50),retriever,explicit,hard,25,5,0.2,0.7028,471.7,20.0,1.28,0.00051
+Gemma-4-31B,multimodal (Recent-50),sketchpad,explicit,hard,25,8,0.32,0.7428,366.8,19.24,5.76,0.00022
+Gemma-4-31B,text (Recent-50),sketchpad + retriever,explicit,hard,25,7,0.28,0.7371,517.1,19.76,5.6,0.00085
+Gemma-4-31B,text (Recent-50),none,explicit,hard,25,8,0.32,0.7543,422.5,20.0,0.0,0.00085
+Gemma-4-31B,text (Recent-50),retriever,explicit,hard,25,7,0.28,0.72,446.3,20.0,1.6,0.00063
+Gemma-4-31B,text (Recent-50),sketchpad,explicit,hard,25,8,0.32,0.7428,416.6,19.76,4.32,0.00038
+Gemma-4-31B,none,sketchpad + retriever,explicit,hard,25,4,0.16,0.6857,451.3,20.0,9.2,0.00035
+Gemma-4-31B,none,none,explicit,hard,25,4,0.16,0.6857,582.9,20.0,0.0,0.0
+Gemma-4-31B,none,retriever,explicit,hard,25,9,0.36,0.7486,588.7,20.0,8.68,0.00041
+Gemma-4-31B,none,sketchpad,explicit,hard,25,5,0.2,0.7143,428.8,20.0,4.52,0.00028
+Gemma-4-31B,multimodal (Recent-50),sketchpad + retriever,explicit,medium,25,20,0.8,0.8686,257.3,20.0,5.36,0.00124
+Gemma-4-31B,multimodal (Recent-50),none,explicit,medium,25,12,0.48,0.6686,178.7,20.0,0.0,0.0
+Gemma-4-31B,multimodal (Recent-50),retriever,explicit,medium,25,17,0.68,0.8114,364.2,20.0,3.16,0.00242
+Gemma-4-31B,multimodal (Recent-50),sketchpad,explicit,medium,25,15,0.6,0.7543,204.4,19.96,4.04,0.0002
+Gemma-4-31B,text (Recent-50),sketchpad + retriever,explicit,medium,25,16,0.64,0.7771,348.3,20.0,4.32,0.00057
+Gemma-4-31B,text (Recent-50),none,explicit,medium,25,10,0.4,0.6114,208.0,20.0,0.0,0.00135
+Gemma-4-31B,text (Recent-50),retriever,explicit,medium,25,14,0.56,0.72,456.4,19.68,1.72,0.00342
+Gemma-4-31B,text (Recent-50),sketchpad,explicit,medium,25,17,0.68,0.7943,232.2,20.0,3.48,0.00034
+Gemma-4-31B,none,sketchpad + retriever,explicit,medium,25,12,0.48,0.6514,426.6,20.0,9.52,0.00028
+Gemma-4-31B,none,none,explicit,medium,25,1,0.04,0.36,437.5,20.0,0.0,0.00037
+Gemma-4-31B,none,retriever,explicit,medium,25,9,0.36,0.5943,588.9,20.0,15.72,0.00014
+Gemma-4-31B,none,sketchpad,explicit,medium,25,12,0.48,0.6629,297.4,20.0,4.16,0.0
+Gemma-4-31B,multimodal (Recent-50),sketchpad + retriever,implicit,easy,25,11,0.44,0.4914,801.7,20.0,6.48,5e-05
+Gemma-4-31B,multimodal (Recent-50),none,implicit,easy,25,3,0.12,0.1829,821.8,20.0,0.0,0.0
+Gemma-4-31B,multimodal (Recent-50),retriever,implicit,easy,25,9,0.36,0.4229,923.2,20.0,1.4,4e-05
+Gemma-4-31B,multimodal (Recent-50),sketchpad,implicit,easy,25,6,0.24,0.3086,676.2,20.0,6.76,6e-05
+Gemma-4-31B,text (Recent-50),sketchpad + retriever,implicit,easy,25,8,0.32,0.3886,734.5,20.0,4.8,0.00011
+Gemma-4-31B,text (Recent-50),none,implicit,easy,25,3,0.12,0.2057,851.2,20.0,0.0,0.0
+Gemma-4-31B,text (Recent-50),retriever,implicit,easy,25,7,0.28,0.36,959.8,20.0,1.48,8e-05
+Gemma-4-31B,text (Recent-50),sketchpad,implicit,easy,25,7,0.28,0.36,804.8,20.0,5.16,0.0001
+Gemma-4-31B,none,sketchpad + retriever,implicit,easy,25,8,0.32,0.3886,796.4,20.0,13.84,0.00015
+Gemma-4-31B,none,none,implicit,easy,25,1,0.04,0.1486,870.0,20.0,0.0,0.00487
+Gemma-4-31B,none,retriever,implicit,easy,25,8,0.32,0.4057,982.4,20.0,10.56,8e-05
+Gemma-4-31B,none,sketchpad,implicit,easy,25,8,0.32,0.3829,802.8,20.0,4.28,0.0002
+Gemma-4-31B,multimodal (Recent-50),sketchpad + retriever,implicit,hard,25,8,0.32,0.76,643.9,20.0,10.32,0.00019
+Gemma-4-31B,multimodal (Recent-50),none,implicit,hard,25,4,0.16,0.7029,826.4,20.0,0.0,0.00015
+Gemma-4-31B,multimodal (Recent-50),retriever,implicit,hard,25,4,0.16,0.68,871.9,20.0,0.92,9e-05
+Gemma-4-31B,multimodal (Recent-50),sketchpad,implicit,hard,25,7,0.28,0.7486,595.7,20.0,8.76,0.00034
+Gemma-4-31B,text (Recent-50),sketchpad + retriever,implicit,hard,25,4,0.16,0.7029,633.8,20.0,7.44,6e-05
+Gemma-4-31B,text (Recent-50),none,implicit,hard,25,2,0.08,0.6743,855.7,20.0,0.0,5e-05
+Gemma-4-31B,text (Recent-50),retriever,implicit,hard,25,4,0.16,0.6971,907.2,20.0,0.88,0.00018
+Gemma-4-31B,text (Recent-50),sketchpad,implicit,hard,25,6,0.24,0.7143,558.8,20.0,8.28,0.00021
+Gemma-4-31B,none,sketchpad + retriever,implicit,hard,25,2,0.08,0.6914,686.4,20.0,12.76,0.00035
+Gemma-4-31B,none,none,implicit,hard,25,1,0.04,0.6571,845.4,20.0,0.0,0.00644
+Gemma-4-31B,none,retriever,implicit,hard,25,5,0.2,0.7257,951.0,20.0,6.24,4e-05
+Gemma-4-31B,none,sketchpad,implicit,hard,25,4,0.16,0.6971,613.0,19.28,4.32,0.00013
+Gemma-4-31B,multimodal (Recent-50),sketchpad + retriever,implicit,medium,25,14,0.56,0.7372,543.8,20.0,9.36,0.00029
+Gemma-4-31B,multimodal (Recent-50),none,implicit,medium,25,4,0.16,0.48,795.0,20.0,0.0,5e-05
+Gemma-4-31B,multimodal (Recent-50),retriever,implicit,medium,25,9,0.36,0.6172,754.8,20.0,1.48,0.00016
+Gemma-4-31B,multimodal (Recent-50),sketchpad,implicit,medium,25,10,0.4,0.6171,499.2,20.0,7.04,0.00016
+Gemma-4-31B,text (Recent-50),sketchpad + retriever,implicit,medium,25,15,0.6,0.76,573.9,20.0,7.96,0.00014
+Gemma-4-31B,text (Recent-50),none,implicit,medium,25,3,0.12,0.4514,824.0,20.0,0.0,5e-05
+Gemma-4-31B,text (Recent-50),retriever,implicit,medium,25,9,0.36,0.5943,868.1,20.0,0.92,5e-05
+Gemma-4-31B,text (Recent-50),sketchpad,implicit,medium,25,10,0.4,0.6229,516.6,20.0,6.92,8e-05
+Gemma-4-31B,none,sketchpad + retriever,implicit,medium,25,12,0.48,0.6686,628.4,20.0,12.16,0.00274
+Gemma-4-31B,none,none,implicit,medium,25,2,0.08,0.4286,924.3,20.0,0.0,0.00558
+Gemma-4-31B,none,retriever,implicit,medium,25,2,0.08,0.4286,1057.0,20.0,5.44,4e-05
+Gemma-4-31B,none,sketchpad,implicit,medium,25,11,0.44,0.6629,713.8,20.0,4.48,0.00028
+Qwen3.8-27B,multimodal (Recent-50),sketchpad + retriever,explicit,easy,25,23,0.92,0.9314,95.0,19.92,1.16,0.00042
+Qwen3.8-27B,multimodal (Recent-50),none,explicit,easy,25,23,0.92,0.9257,80.6,19.04,0.0,0.00149
+Qwen3.8-27B,multimodal (Recent-50),retriever,explicit,easy,25,25,1.0,1.0,92.4,18.12,0.68,0.0
+Qwen3.8-27B,multimodal (Recent-50),sketchpad,explicit,easy,25,23,0.92,0.9314,105.0,19.8,0.52,0.00038
+Qwen3.8-27B,text (Recent-50),sketchpad + retriever,explicit,easy,25,25,1.0,1.0,114.6,19.96,1.72,0.00035
+Qwen3.8-27B,text (Recent-50),none,explicit,easy,25,24,0.96,0.9657,102.6,20.0,0.0,0.00156
+Qwen3.8-27B,text (Recent-50),retriever,explicit,easy,25,24,0.96,0.96,106.6,19.96,0.76,0.0
+Qwen3.8-27B,text (Recent-50),sketchpad,explicit,easy,25,25,1.0,1.0,81.9,19.24,0.76,0.00049
+Qwen3.8-27B,none,sketchpad + retriever,explicit,easy,25,18,0.72,0.7543,250.8,19.12,4.12,0.00016
+Qwen3.8-27B,none,none,explicit,easy,25,4,0.16,0.2114,102.0,19.8,0.0,0.0
+Qwen3.8-27B,none,retriever,explicit,easy,25,12,0.48,0.5257,125.8,19.84,2.8,0.00032
+Qwen3.8-27B,none,sketchpad,explicit,easy,25,16,0.64,0.6743,284.4,19.28,1.52,0.00042
+Qwen3.8-27B,multimodal (Recent-50),sketchpad + retriever,explicit,hard,25,5,0.2,0.7314,457.6,19.52,3.28,0.00079
+Qwen3.8-27B,multimodal (Recent-50),none,explicit,hard,25,6,0.24,0.7257,292.1,19.92,0.0,0.00068
+Qwen3.8-27B,multimodal (Recent-50),retriever,explicit,hard,25,4,0.16,0.6857,336.5,18.88,1.52,0.00036
+Qwen3.8-27B,multimodal (Recent-50),sketchpad,explicit,hard,25,6,0.24,0.72,401.0,19.12,1.92,0.0012
+Qwen3.8-27B,text (Recent-50),sketchpad + retriever,explicit,hard,25,7,0.28,0.7371,507.7,18.88,3.48,0.00347
+Qwen3.8-27B,text (Recent-50),none,explicit,hard,25,7,0.28,0.7429,309.4,19.72,0.0,0.00207
+Qwen3.8-27B,text (Recent-50),retriever,explicit,hard,25,9,0.36,0.76,471.1,19.72,3.36,0.00059
+Qwen3.8-27B,text (Recent-50),sketchpad,explicit,hard,25,10,0.4,0.7943,513.2,19.96,3.24,0.00156
+Qwen3.8-27B,none,sketchpad + retriever,explicit,hard,25,4,0.16,0.7029,720.9,17.84,6.6,0.002
+Qwen3.8-27B,none,none,explicit,hard,25,5,0.2,0.68,210.4,19.2,0.0,0.0
+Qwen3.8-27B,none,retriever,explicit,hard,25,7,0.28,0.7314,322.4,20.0,5.96,0.00025
+Qwen3.8-27B,none,sketchpad,explicit,hard,25,8,0.32,0.7371,547.4,18.84,5.12,0.00037
+Qwen3.8-27B,multimodal (Recent-50),sketchpad + retriever,explicit,medium,25,17,0.68,0.8114,123.5,19.8,1.64,0.00324
+Qwen3.8-27B,multimodal (Recent-50),none,explicit,medium,25,17,0.68,0.8,122.0,19.32,0.0,0.00459
+Qwen3.8-27B,multimodal (Recent-50),retriever,explicit,medium,25,17,0.68,0.7943,144.4,19.4,0.8,0.00277
+Qwen3.8-27B,multimodal (Recent-50),sketchpad,explicit,medium,25,19,0.76,0.8514,164.5,19.52,1.0,0.0034
+Qwen3.8-27B,text (Recent-50),sketchpad + retriever,explicit,medium,25,19,0.76,0.8629,131.6,19.4,1.72,0.00091
+Qwen3.8-27B,text (Recent-50),none,explicit,medium,25,16,0.64,0.7829,143.8,19.92,0.0,0.00751
+Qwen3.8-27B,text (Recent-50),retriever,explicit,medium,25,15,0.6,0.7543,137.3,20.0,1.36,0.00058
+Qwen3.8-27B,text (Recent-50),sketchpad,explicit,medium,25,14,0.56,0.7372,143.6,19.88,1.12,0.00167
+Qwen3.8-27B,none,sketchpad + retriever,explicit,medium,25,15,0.6,0.7486,306.6,19.68,5.2,0.0013
+Qwen3.8-27B,none,none,explicit,medium,25,1,0.04,0.3829,93.4,19.16,0.0,0.0
+Qwen3.8-27B,none,retriever,explicit,medium,25,11,0.44,0.6572,138.6,19.6,5.2,0.00087
+Qwen3.8-27B,none,sketchpad,explicit,medium,25,12,0.48,0.6743,329.3,19.92,2.44,0.00036
+Qwen3.8-27B,multimodal (Recent-50),sketchpad + retriever,implicit,easy,25,18,0.72,0.7543,188.7,19.76,1.44,0.00064
+Qwen3.8-27B,multimodal (Recent-50),none,implicit,easy,25,20,0.8,0.8286,167.4,19.36,0.0,0.00024
+Qwen3.8-27B,multimodal (Recent-50),retriever,implicit,easy,25,23,0.92,0.9314,184.6,19.8,1.64,0.00022
+Qwen3.8-27B,multimodal (Recent-50),sketchpad,implicit,easy,25,16,0.64,0.68,206.8,19.52,0.48,0.0
+Qwen3.8-27B,text (Recent-50),sketchpad + retriever,implicit,easy,25,19,0.76,0.7886,201.0,19.8,1.52,0.0006
+Qwen3.8-27B,text (Recent-50),none,implicit,easy,25,20,0.8,0.8229,143.5,19.76,0.0,0.00251
+Qwen3.8-27B,text (Recent-50),retriever,implicit,easy,25,15,0.6,0.6457,205.1,19.76,1.48,0.00039
+Qwen3.8-27B,text (Recent-50),sketchpad,implicit,easy,25,18,0.72,0.7543,198.6,19.88,0.52,0.0
+Qwen3.8-27B,none,sketchpad + retriever,implicit,easy,25,13,0.52,0.5714,488.8,19.6,4.12,0.00016
+Qwen3.8-27B,none,none,implicit,easy,25,1,0.04,0.1429,228.7,18.96,0.0,0.0
+Qwen3.8-27B,none,retriever,implicit,easy,25,6,0.24,0.3257,214.4,18.36,3.36,0.0
+Qwen3.8-27B,none,sketchpad,implicit,easy,25,7,0.28,0.3657,385.8,19.64,1.24,0.0
+Qwen3.8-27B,multimodal (Recent-50),sketchpad + retriever,implicit,hard,25,6,0.24,0.7371,349.6,19.8,2.24,0.00046
+Qwen3.8-27B,multimodal (Recent-50),none,implicit,hard,25,8,0.32,0.7829,275.3,19.8,0.0,0.00029
+Qwen3.8-27B,multimodal (Recent-50),retriever,implicit,hard,25,10,0.4,0.8057,280.6,19.36,1.56,0.00071
+Qwen3.8-27B,multimodal (Recent-50),sketchpad,implicit,hard,25,8,0.32,0.7714,344.2,19.32,1.84,0.0007
+Qwen3.8-27B,text (Recent-50),sketchpad + retriever,implicit,hard,25,8,0.32,0.7714,324.1,20.0,2.84,0.00062
+Qwen3.8-27B,text (Recent-50),none,implicit,hard,25,5,0.2,0.7257,323.3,19.6,0.0,0.00173
+Qwen3.8-27B,text (Recent-50),retriever,implicit,hard,25,7,0.28,0.7771,319.5,19.96,1.36,0.00088
+Qwen3.8-27B,text (Recent-50),sketchpad,implicit,hard,25,11,0.44,0.8,336.6,19.4,2.44,0.00012
+Qwen3.8-27B,none,sketchpad + retriever,implicit,hard,25,6,0.24,0.76,284.4,18.12,6.0,0.00056
+Qwen3.8-27B,none,none,implicit,hard,25,4,0.16,0.7086,215.0,16.68,0.0,0.0
+Qwen3.8-27B,none,retriever,implicit,hard,25,4,0.16,0.72,232.7,18.76,5.2,0.0
+Qwen3.8-27B,none,sketchpad,implicit,hard,25,6,0.24,0.72,327.3,19.72,3.56,0.00024
+Qwen3.8-27B,multimodal (Recent-50),sketchpad + retriever,implicit,medium,25,17,0.68,0.8114,151.0,19.64,1.24,0.00026
+Qwen3.8-27B,multimodal (Recent-50),none,implicit,medium,25,18,0.72,0.8343,126.8,19.48,0.0,0.00063
+Qwen3.8-27B,multimodal (Recent-50),retriever,implicit,medium,25,16,0.64,0.7886,130.4,19.56,0.48,0.00031
+Qwen3.8-27B,multimodal (Recent-50),sketchpad,implicit,medium,25,18,0.72,0.8343,134.8,19.64,1.24,0.00208
+Qwen3.8-27B,text (Recent-50),sketchpad + retriever,implicit,medium,25,18,0.72,0.8343,133.6,19.6,1.2,0.0003
+Qwen3.8-27B,text (Recent-50),none,implicit,medium,25,17,0.68,0.8172,113.4,19.32,0.0,0.00247
+Qwen3.8-27B,text (Recent-50),retriever,implicit,medium,25,20,0.8,0.8857,147.1,19.88,0.96,0.00054
+Qwen3.8-27B,text (Recent-50),sketchpad,implicit,medium,25,15,0.6,0.7657,147.2,19.36,0.8,0.00082
+Qwen3.8-27B,none,sketchpad + retriever,implicit,medium,25,17,0.68,0.8114,230.8,19.84,6.08,0.0
+Qwen3.8-27B,none,none,implicit,medium,25,7,0.28,0.5543,121.4,17.68,0.0,0.0
+Qwen3.8-27B,none,retriever,implicit,medium,25,8,0.32,0.56,127.5,19.4,7.2,0.00125
+Qwen3.8-27B,none,sketchpad,implicit,medium,25,11,0.44,0.6457,182.7,19.96,2.12,0.0
+GLM-4.6V-Flash,multimodal (Recent-50),sketchpad + retriever,explicit,easy,25,8,0.32,0.3886,152.6,10.8,0.72,0.0
+GLM-4.6V-Flash,multimodal (Recent-50),none,explicit,easy,25,10,0.4,0.4686,87.6,9.48,0.0,0.00183
+GLM-4.6V-Flash,multimodal (Recent-50),retriever,explicit,easy,25,7,0.28,0.3429,90.0,9.72,1.72,0.0
+GLM-4.6V-Flash,multimodal (Recent-50),sketchpad,explicit,easy,25,12,0.48,0.5486,177.0,10.52,1.24,0.01989
+GLM-4.6V-Flash,text (Recent-50),sketchpad + retriever,explicit,easy,25,11,0.44,0.4743,279.0,12.56,1.52,0.02939
+GLM-4.6V-Flash,text (Recent-50),none,explicit,easy,25,13,0.52,0.56,125.2,10.8,0.0,0.00671
+GLM-4.6V-Flash,text (Recent-50),retriever,explicit,easy,25,10,0.4,0.4629,112.4,11.52,0.44,0.00071
+GLM-4.6V-Flash,text (Recent-50),sketchpad,explicit,easy,25,11,0.44,0.4972,317.4,12.12,1.4,0.00869
+GLM-4.6V-Flash,none,sketchpad + retriever,explicit,easy,25,5,0.2,0.2857,566.4,15.64,11.92,0.02705
+GLM-4.6V-Flash,none,none,explicit,easy,25,7,0.28,0.36,217.2,13.28,0.0,0.04108
+GLM-4.6V-Flash,none,retriever,explicit,easy,25,6,0.24,0.32,120.9,11.04,2.64,0.03276
+GLM-4.6V-Flash,none,sketchpad,explicit,easy,25,6,0.24,0.3257,410.1,14.24,18.2,0.01327
+GLM-4.6V-Flash,multimodal (Recent-50),sketchpad + retriever,explicit,hard,25,5,0.2,0.6971,175.6,5.48,1.64,0.00114
+GLM-4.6V-Flash,multimodal (Recent-50),none,explicit,hard,25,5,0.2,0.6857,94.0,5.48,0.0,0.01191
+GLM-4.6V-Flash,multimodal (Recent-50),retriever,explicit,hard,25,6,0.24,0.7143,104.4,5.4,1.12,0.05362
+GLM-4.6V-Flash,multimodal (Recent-50),sketchpad,explicit,hard,25,1,0.04,0.6629,181.0,7.32,1.08,0.00088
+GLM-4.6V-Flash,text (Recent-50),sketchpad + retriever,explicit,hard,25,1,0.04,0.64,196.3,6.68,1.52,0.03363
+GLM-4.6V-Flash,text (Recent-50),none,explicit,hard,25,4,0.16,0.6914,109.0,6.0,0.0,0.0011
+GLM-4.6V-Flash,text (Recent-50),retriever,explicit,hard,25,3,0.12,0.6628,118.8,7.24,0.32,0.0384
+GLM-4.6V-Flash,text (Recent-50),sketchpad,explicit,hard,25,3,0.12,0.6457,175.2,6.12,1.4,0.00548
+GLM-4.6V-Flash,none,sketchpad + retriever,explicit,hard,25,1,0.04,0.6228,266.0,7.56,7.08,0.01353
+GLM-4.6V-Flash,none,none,explicit,hard,25,3,0.12,0.6743,123.0,5.68,0.0,0.02568
+GLM-4.6V-Flash,none,retriever,explicit,hard,25,4,0.16,0.6857,76.3,4.4,1.72,0.01521
+GLM-4.6V-Flash,none,sketchpad,explicit,hard,25,5,0.2,0.6857,328.2,9.88,10.28,0.00841
+GLM-4.6V-Flash,multimodal (Recent-50),sketchpad + retriever,explicit,medium,25,6,0.24,0.5086,124.0,6.96,1.0,0.04805
+GLM-4.6V-Flash,multimodal (Recent-50),none,explicit,medium,25,4,0.16,0.4457,112.7,7.6,0.0,0.00355
+GLM-4.6V-Flash,multimodal (Recent-50),retriever,explicit,medium,25,3,0.12,0.4457,87.8,7.2,0.92,0.0
+GLM-4.6V-Flash,multimodal (Recent-50),sketchpad,explicit,medium,25,5,0.2,0.48,184.4,6.68,3.2,0.09911
+GLM-4.6V-Flash,text (Recent-50),sketchpad + retriever,explicit,medium,25,5,0.2,0.4686,232.9,9.16,3.24,0.0249
+GLM-4.6V-Flash,text (Recent-50),none,explicit,medium,25,3,0.12,0.4229,168.3,9.28,0.0,0.0038
+GLM-4.6V-Flash,text (Recent-50),retriever,explicit,medium,25,9,0.36,0.5829,109.3,8.8,1.24,0.00037
+GLM-4.6V-Flash,text (Recent-50),sketchpad,explicit,medium,25,3,0.12,0.4229,204.7,7.56,0.92,0.0
+GLM-4.6V-Flash,none,sketchpad + retriever,explicit,medium,25,6,0.24,0.5257,337.3,10.64,13.68,0.02028
+GLM-4.6V-Flash,none,none,explicit,medium,25,9,0.36,0.6,129.1,9.48,0.0,0.02757
+GLM-4.6V-Flash,none,retriever,explicit,medium,25,7,0.28,0.52,166.5,10.52,3.6,0.01418
+GLM-4.6V-Flash,none,sketchpad,explicit,medium,25,5,0.2,0.48,367.3,14.12,21.48,0.01035
+GLM-4.6V-Flash,multimodal (Recent-50),sketchpad + retriever,implicit,easy,25,3,0.12,0.2286,84.8,10.08,0.48,0.00047
+GLM-4.6V-Flash,multimodal (Recent-50),none,implicit,easy,25,6,0.24,0.3429,34.0,11.04,0.0,0.0
+GLM-4.6V-Flash,multimodal (Recent-50),retriever,implicit,easy,25,5,0.2,0.28,50.9,11.56,0.04,0.0055
+GLM-4.6V-Flash,multimodal (Recent-50),sketchpad,implicit,easy,25,3,0.12,0.2115,95.7,11.64,0.52,0.00084
+GLM-4.6V-Flash,text (Recent-50),sketchpad + retriever,implicit,easy,25,3,0.12,0.2115,103.7,11.16,0.32,0.0
+GLM-4.6V-Flash,text (Recent-50),none,implicit,easy,25,5,0.2,0.2972,42.8,12.24,0.0,0.0
+GLM-4.6V-Flash,text (Recent-50),retriever,implicit,easy,25,5,0.2,0.2743,67.1,12.84,0.0,0.00298
+GLM-4.6V-Flash,text (Recent-50),sketchpad,implicit,easy,25,4,0.16,0.2629,109.6,13.36,0.4,0.0
+GLM-4.6V-Flash,none,sketchpad + retriever,implicit,easy,25,2,0.08,0.1715,324.0,13.36,2.56,0.01284
+GLM-4.6V-Flash,none,none,implicit,easy,25,2,0.08,0.1772,112.2,17.36,0.0,0.00321
+GLM-4.6V-Flash,none,retriever,implicit,easy,25,2,0.08,0.1543,59.7,12.08,0.12,0.00067
+GLM-4.6V-Flash,none,sketchpad,implicit,easy,25,2,0.08,0.1715,293.8,15.64,1.44,0.00776
+GLM-4.6V-Flash,multimodal (Recent-50),sketchpad + retriever,implicit,hard,25,1,0.04,0.6571,88.5,6.68,0.56,0.01447
+GLM-4.6V-Flash,multimodal (Recent-50),none,implicit,hard,25,0,0.0,0.6343,49.9,7.44,0.0,0.01363
+GLM-4.6V-Flash,multimodal (Recent-50),retriever,implicit,hard,25,1,0.04,0.64,70.2,7.6,0.04,0.00114
+GLM-4.6V-Flash,multimodal (Recent-50),sketchpad,implicit,hard,25,2,0.08,0.6514,122.4,7.76,0.8,0.0
+GLM-4.6V-Flash,text (Recent-50),sketchpad + retriever,implicit,hard,25,1,0.04,0.6629,173.2,8.56,0.48,0.00023
+GLM-4.6V-Flash,text (Recent-50),none,implicit,hard,25,1,0.04,0.6571,64.0,9.6,0.0,0.03186
+GLM-4.6V-Flash,text (Recent-50),retriever,implicit,hard,25,1,0.04,0.6743,122.1,10.24,0.08,0.00033
+GLM-4.6V-Flash,text (Recent-50),sketchpad,implicit,hard,25,4,0.16,0.68,150.6,8.48,0.92,0.0
+GLM-4.6V-Flash,none,sketchpad + retriever,implicit,hard,25,0,0.0,0.6286,488.0,12.72,2.2,0.00123
+GLM-4.6V-Flash,none,none,implicit,hard,25,1,0.04,0.6571,134.2,12.88,0.0,0.00387
+GLM-4.6V-Flash,none,retriever,implicit,hard,25,0,0.0,0.6286,104.9,8.08,0.08,0.00305
+GLM-4.6V-Flash,none,sketchpad,implicit,hard,25,2,0.08,0.6686,542.0,15.04,2.36,0.00325
+GLM-4.6V-Flash,multimodal (Recent-50),sketchpad + retriever,implicit,medium,25,2,0.08,0.4343,98.4,8.48,0.64,0.00041
+GLM-4.6V-Flash,multimodal (Recent-50),none,implicit,medium,25,2,0.08,0.4229,43.3,10.12,0.0,0.00185
+GLM-4.6V-Flash,multimodal (Recent-50),retriever,implicit,medium,25,1,0.04,0.3657,73.3,10.2,0.24,0.00382
+GLM-4.6V-Flash,multimodal (Recent-50),sketchpad,implicit,medium,25,0,0.0,0.3486,105.9,9.16,0.8,0.00944
+GLM-4.6V-Flash,text (Recent-50),sketchpad + retriever,implicit,medium,25,0,0.0,0.3257,199.0,11.6,0.36,0.0008
+GLM-4.6V-Flash,text (Recent-50),none,implicit,medium,25,2,0.08,0.4172,61.5,10.52,0.0,0.00195
+GLM-4.6V-Flash,text (Recent-50),retriever,implicit,medium,25,2,0.08,0.4172,92.2,9.52,0.0,0.0
+GLM-4.6V-Flash,text (Recent-50),sketchpad,implicit,medium,25,0,0.0,0.3714,174.2,10.04,0.68,0.00023
+GLM-4.6V-Flash,none,sketchpad + retriever,implicit,medium,25,2,0.08,0.4114,566.6,16.12,3.44,0.00275
+GLM-4.6V-Flash,none,none,implicit,medium,25,2,0.08,0.44,129.4,15.72,0.0,0.01762
+GLM-4.6V-Flash,none,retriever,implicit,medium,25,1,0.04,0.3886,99.6,12.2,0.08,0.0221
+GLM-4.6V-Flash,none,sketchpad,implicit,medium,25,5,0.2,0.5029,357.7,15.04,1.28,0.00593
+Qwen3-VL-8B,multimodal (Recent-50),sketchpad + retriever,explicit,easy,25,9,0.36,0.4286,803.5,14.44,4.72,0.00403
+Qwen3-VL-8B,multimodal (Recent-50),none,explicit,easy,25,3,0.12,0.2057,447.4,17.4,0.0,0.0
+Qwen3-VL-8B,multimodal (Recent-50),retriever,explicit,easy,25,7,0.28,0.3429,590.3,16.8,0.44,0.00237
+Qwen3-VL-8B,multimodal (Recent-50),sketchpad,explicit,easy,25,9,0.36,0.4229,1012.5,14.72,2.52,0.00071
+Qwen3-VL-8B,text (Recent-50),sketchpad + retriever,explicit,easy,25,6,0.24,0.3029,974.6,15.28,2.04,0.00049
+Qwen3-VL-8B,text (Recent-50),none,explicit,easy,25,4,0.16,0.2457,485.6,17.56,0.0,0.00016
+Qwen3-VL-8B,text (Recent-50),retriever,explicit,easy,25,6,0.24,0.32,695.8,18.4,0.56,0.0253
+Qwen3-VL-8B,text (Recent-50),sketchpad,explicit,easy,25,9,0.36,0.4229,852.2,15.4,1.48,0.01061
+Qwen3-VL-8B,none,sketchpad + retriever,explicit,easy,25,6,0.24,0.3029,1050.7,15.76,4.36,0.00548
+Qwen3-VL-8B,none,none,explicit,easy,25,7,0.28,0.3429,946.4,13.76,0.0,0.01048
+Qwen3-VL-8B,none,retriever,explicit,easy,25,8,0.32,0.4057,788.5,13.88,0.12,0.00893
+Qwen3-VL-8B,none,sketchpad,explicit,easy,25,8,0.32,0.3943,1044.8,13.32,3.16,0.00417
+Qwen3-VL-8B,multimodal (Recent-50),sketchpad + retriever,explicit,hard,25,2,0.08,0.6457,760.3,14.04,9.56,0.00253
+Qwen3-VL-8B,multimodal (Recent-50),none,explicit,hard,25,4,0.16,0.6628,426.9,14.24,0.0,0.00572
+Qwen3-VL-8B,multimodal (Recent-50),retriever,explicit,hard,25,3,0.12,0.6743,581.6,14.84,0.2,0.02682
+Qwen3-VL-8B,multimodal (Recent-50),sketchpad,explicit,hard,25,4,0.16,0.6686,680.2,10.96,6.44,0.01035
+Qwen3-VL-8B,text (Recent-50),sketchpad + retriever,explicit,hard,25,4,0.16,0.6628,718.7,13.16,4.84,0.00195
+Qwen3-VL-8B,text (Recent-50),none,explicit,hard,25,4,0.16,0.6628,510.4,14.64,0.0,0.00165
+Qwen3-VL-8B,text (Recent-50),retriever,explicit,hard,25,3,0.12,0.6514,696.5,16.56,1.08,0.0189
+Qwen3-VL-8B,text (Recent-50),sketchpad,explicit,hard,25,5,0.2,0.68,540.0,10.48,3.36,0.0163
+Qwen3-VL-8B,none,sketchpad + retriever,explicit,hard,25,2,0.08,0.6457,909.9,13.36,7.08,0.00426
+Qwen3-VL-8B,none,none,explicit,hard,25,4,0.16,0.6743,593.4,10.08,0.0,0.00142
+Qwen3-VL-8B,none,retriever,explicit,hard,25,4,0.16,0.6914,361.6,8.36,0.0,0.01206
+Qwen3-VL-8B,none,sketchpad,explicit,hard,25,3,0.12,0.68,839.8,11.76,5.32,0.00667
+Qwen3-VL-8B,multimodal (Recent-50),sketchpad + retriever,explicit,medium,25,6,0.24,0.5143,818.0,13.88,6.0,0.05081
+Qwen3-VL-8B,multimodal (Recent-50),none,explicit,medium,25,7,0.28,0.52,430.6,16.88,0.0,0.02647
+Qwen3-VL-8B,multimodal (Recent-50),retriever,explicit,medium,25,7,0.28,0.5257,695.8,18.04,0.64,0.01201
+Qwen3-VL-8B,multimodal (Recent-50),sketchpad,explicit,medium,25,4,0.16,0.4457,677.9,12.36,3.88,0.10249
+Qwen3-VL-8B,text (Recent-50),sketchpad + retriever,explicit,medium,25,6,0.24,0.5143,911.4,16.4,6.16,0.00268
+Qwen3-VL-8B,text (Recent-50),none,explicit,medium,25,4,0.16,0.4514,547.9,17.48,0.0,0.0008
+Qwen3-VL-8B,text (Recent-50),retriever,explicit,medium,25,3,0.12,0.4343,549.8,17.72,0.28,0.0032
+Qwen3-VL-8B,text (Recent-50),sketchpad,explicit,medium,25,6,0.24,0.5143,608.2,13.52,2.36,0.0244
+Qwen3-VL-8B,none,sketchpad + retriever,explicit,medium,25,4,0.16,0.4514,940.2,13.8,6.12,0.00221
+Qwen3-VL-8B,none,none,explicit,medium,25,7,0.28,0.5257,667.6,10.28,0.0,0.00288
+Qwen3-VL-8B,none,retriever,explicit,medium,25,4,0.16,0.4743,778.7,15.12,0.2,0.00606
+Qwen3-VL-8B,none,sketchpad,explicit,medium,25,7,0.28,0.5371,813.0,13.16,3.96,0.00187
+Qwen3-VL-8B,multimodal (Recent-50),sketchpad + retriever,implicit,easy,25,5,0.2,0.2915,1005.0,14.44,4.44,0.01381
+Qwen3-VL-8B,multimodal (Recent-50),none,implicit,easy,25,3,0.12,0.2115,448.4,17.92,0.0,0.00678
+Qwen3-VL-8B,multimodal (Recent-50),retriever,implicit,easy,25,5,0.2,0.28,628.6,19.08,1.2,0.00191
+Qwen3-VL-8B,multimodal (Recent-50),sketchpad,implicit,easy,25,4,0.16,0.24,1023.8,14.16,2.2,0.00156
+Qwen3-VL-8B,text (Recent-50),sketchpad + retriever,implicit,easy,25,1,0.04,0.16,939.8,13.04,1.88,0.00068
+Qwen3-VL-8B,text (Recent-50),none,implicit,easy,25,3,0.12,0.2,478.5,18.48,0.0,0.00109
+Qwen3-VL-8B,text (Recent-50),retriever,implicit,easy,25,3,0.12,0.2057,752.2,19.2,0.48,0.0084
+Qwen3-VL-8B,text (Recent-50),sketchpad,implicit,easy,25,3,0.12,0.2229,1003.0,13.24,1.52,0.00096
+Qwen3-VL-8B,none,sketchpad + retriever,implicit,easy,25,2,0.08,0.1772,1016.9,13.4,1.8,0.00106
+Qwen3-VL-8B,none,none,implicit,easy,25,2,0.08,0.1829,892.7,12.24,0.0,0.00094
+Qwen3-VL-8B,none,retriever,implicit,easy,25,2,0.08,0.1772,948.9,12.44,0.2,0.00316
+Qwen3-VL-8B,none,sketchpad,implicit,easy,25,0,0.0,0.1086,988.8,10.48,2.2,0.00579
+Qwen3-VL-8B,multimodal (Recent-50),sketchpad + retriever,implicit,hard,25,2,0.08,0.6743,909.4,10.48,4.16,0.00691
+Qwen3-VL-8B,multimodal (Recent-50),none,implicit,hard,25,1,0.04,0.6629,596.5,15.08,0.0,0.00811
+Qwen3-VL-8B,multimodal (Recent-50),retriever,implicit,hard,25,1,0.04,0.6286,684.8,14.64,0.32,0.00438
+Qwen3-VL-8B,multimodal (Recent-50),sketchpad,implicit,hard,25,3,0.12,0.6857,961.0,10.6,4.36,0.00678
+Qwen3-VL-8B,text (Recent-50),sketchpad + retriever,implicit,hard,25,1,0.04,0.64,951.8,10.28,1.96,0.00664
+Qwen3-VL-8B,text (Recent-50),none,implicit,hard,25,2,0.08,0.6686,736.7,17.64,0.0,0.00136
+Qwen3-VL-8B,text (Recent-50),retriever,implicit,hard,25,2,0.08,0.6686,877.1,16.32,0.32,0.00169
+Qwen3-VL-8B,text (Recent-50),sketchpad,implicit,hard,25,0,0.0,0.6343,965.7,10.68,1.56,0.00659
+Qwen3-VL-8B,none,sketchpad + retriever,implicit,hard,25,4,0.16,0.6914,1046.4,15.4,2.0,0.00237
+Qwen3-VL-8B,none,none,implicit,hard,25,2,0.08,0.6457,837.0,12.24,0.0,0.00081
+Qwen3-VL-8B,none,retriever,implicit,hard,25,2,0.08,0.6457,879.6,13.84,0.44,0.0035
+Qwen3-VL-8B,none,sketchpad,implicit,hard,25,2,0.08,0.6628,866.3,12.92,1.48,0.00411
+Qwen3-VL-8B,multimodal (Recent-50),sketchpad + retriever,implicit,medium,25,3,0.12,0.4457,989.4,13.68,6.4,0.01176
+Qwen3-VL-8B,multimodal (Recent-50),none,implicit,medium,25,6,0.24,0.5257,530.2,17.8,0.0,0.00475
+Qwen3-VL-8B,multimodal (Recent-50),retriever,implicit,medium,25,5,0.2,0.4857,779.0,18.04,0.56,0.00616
+Qwen3-VL-8B,multimodal (Recent-50),sketchpad,implicit,medium,25,4,0.16,0.4686,910.4,11.0,3.8,0.02751
+Qwen3-VL-8B,text (Recent-50),sketchpad + retriever,implicit,medium,25,1,0.04,0.3886,984.2,11.84,2.72,0.00476
+Qwen3-VL-8B,text (Recent-50),none,implicit,medium,25,4,0.16,0.4686,636.0,17.6,0.0,0.00031
+Qwen3-VL-8B,text (Recent-50),retriever,implicit,medium,25,5,0.2,0.4972,884.0,18.12,0.28,0.00235
+Qwen3-VL-8B,text (Recent-50),sketchpad,implicit,medium,25,2,0.08,0.4057,1020.4,11.28,1.36,0.00706
+Qwen3-VL-8B,none,sketchpad + retriever,implicit,medium,25,2,0.08,0.4114,1027.5,14.36,2.56,0.0014
+Qwen3-VL-8B,none,none,implicit,medium,25,2,0.08,0.4,748.0,11.52,0.0,0.00519
+Qwen3-VL-8B,none,retriever,implicit,medium,25,0,0.0,0.3543,906.8,13.4,0.04,0.00234
+Qwen3-VL-8B,none,sketchpad,implicit,medium,25,3,0.12,0.4286,1050.8,14.32,2.44,0.00335
+Qwen3.5-9B,multimodal (Recent-50),sketchpad + retriever,explicit,easy,25,20,0.8,0.8229,185.6,16.16,0.84,0.00022
+Qwen3.5-9B,multimodal (Recent-50),none,explicit,easy,25,12,0.48,0.5314,32.6,13.4,0.0,0.00491
+Qwen3.5-9B,multimodal (Recent-50),retriever,explicit,easy,25,18,0.72,0.7486,50.5,16.16,0.2,0.00475
+Qwen3.5-9B,multimodal (Recent-50),sketchpad,explicit,easy,25,17,0.68,0.7086,96.7,17.52,0.68,0.00165
+Qwen3.5-9B,text (Recent-50),sketchpad + retriever,explicit,easy,25,13,0.52,0.5657,300.3,18.44,1.2,0.00027
+Qwen3.5-9B,text (Recent-50),none,explicit,easy,25,18,0.72,0.7486,59.4,15.28,0.0,0.00404
+Qwen3.5-9B,text (Recent-50),retriever,explicit,easy,25,17,0.68,0.72,72.2,16.28,0.4,0.00055
+Qwen3.5-9B,text (Recent-50),sketchpad,explicit,easy,25,16,0.64,0.6743,168.8,18.44,1.48,0.00071
+Qwen3.5-9B,none,sketchpad + retriever,explicit,easy,25,10,0.4,0.4572,742.9,19.0,11.56,0.00048
+Qwen3.5-9B,none,none,explicit,easy,25,4,0.16,0.2572,297.8,18.88,0.0,0.00175
+Qwen3.5-9B,none,retriever,explicit,easy,25,2,0.08,0.1715,716.5,20.0,1.04,0.0005
+Qwen3.5-9B,none,sketchpad,explicit,easy,25,7,0.28,0.3429,877.6,20.0,11.44,0.00023
+Qwen3.5-9B,multimodal (Recent-50),sketchpad + retriever,explicit,hard,25,3,0.12,0.6971,290.7,17.92,4.36,0.00509
+Qwen3.5-9B,multimodal (Recent-50),none,explicit,hard,25,5,0.2,0.7143,99.6,11.76,0.0,0.02651
+Qwen3.5-9B,multimodal (Recent-50),retriever,explicit,hard,25,7,0.28,0.7486,149.5,15.52,6.6,0.00856
+Qwen3.5-9B,multimodal (Recent-50),sketchpad,explicit,hard,25,6,0.24,0.7143,306.3,16.48,2.84,0.00366
+Qwen3.5-9B,text (Recent-50),sketchpad + retriever,explicit,hard,25,5,0.2,0.6971,470.3,19.0,6.76,0.00153
+Qwen3.5-9B,text (Recent-50),none,explicit,hard,25,4,0.16,0.68,83.6,15.44,0.0,0.00478
+Qwen3.5-9B,text (Recent-50),retriever,explicit,hard,25,2,0.08,0.6628,216.4,15.52,0.6,0.00222
+Qwen3.5-9B,text (Recent-50),sketchpad,explicit,hard,25,3,0.12,0.6743,371.8,18.56,4.32,0.00194
+Qwen3.5-9B,none,sketchpad + retriever,explicit,hard,25,5,0.2,0.6971,632.1,18.04,30.92,0.00114
+Qwen3.5-9B,none,none,explicit,hard,25,2,0.08,0.6343,454.4,19.32,0.0,0.0007
+Qwen3.5-9B,none,retriever,explicit,hard,25,3,0.12,0.6457,721.2,20.0,5.16,0.00105
+Qwen3.5-9B,none,sketchpad,explicit,hard,25,2,0.08,0.6514,630.5,19.36,16.08,0.00082
+Qwen3.5-9B,multimodal (Recent-50),sketchpad + retriever,explicit,medium,25,7,0.28,0.5543,98.2,15.96,1.8,0.00163
+Qwen3.5-9B,multimodal (Recent-50),none,explicit,medium,25,9,0.36,0.6057,39.6,10.84,0.0,0.01009
+Qwen3.5-9B,multimodal (Recent-50),retriever,explicit,medium,25,9,0.36,0.5829,62.8,15.36,0.4,0.00764
+Qwen3.5-9B,multimodal (Recent-50),sketchpad,explicit,medium,25,9,0.36,0.5829,139.7,15.6,1.84,0.00115
+Qwen3.5-9B,text (Recent-50),sketchpad + retriever,explicit,medium,25,7,0.28,0.5429,157.2,17.44,2.16,0.00051
+Qwen3.5-9B,text (Recent-50),none,explicit,medium,25,4,0.16,0.4571,53.3,12.92,0.0,0.003
+Qwen3.5-9B,text (Recent-50),retriever,explicit,medium,25,8,0.32,0.56,65.5,15.8,0.24,0.00122
+Qwen3.5-9B,text (Recent-50),sketchpad,explicit,medium,25,7,0.28,0.5314,143.2,17.64,1.16,0.00028
+Qwen3.5-9B,none,sketchpad + retriever,explicit,medium,25,5,0.2,0.4857,813.2,20.0,14.04,0.00039
+Qwen3.5-9B,none,none,explicit,medium,25,3,0.12,0.4114,362.1,20.0,0.0,0.00022
+Qwen3.5-9B,none,retriever,explicit,medium,25,2,0.08,0.3943,816.2,19.92,1.36,0.00029
+Qwen3.5-9B,none,sketchpad,explicit,medium,25,4,0.16,0.4571,944.1,20.0,13.04,0.00038
+Qwen3.5-9B,multimodal (Recent-50),sketchpad + retriever,implicit,easy,25,6,0.24,0.32,156.7,16.68,1.2,0.00077
+Qwen3.5-9B,multimodal (Recent-50),none,implicit,easy,25,12,0.48,0.5429,37.8,14.64,0.0,0.00847
+Qwen3.5-9B,multimodal (Recent-50),retriever,implicit,easy,25,11,0.44,0.5029,49.9,14.04,0.04,0.0024
+Qwen3.5-9B,multimodal (Recent-50),sketchpad,implicit,easy,25,10,0.4,0.4572,186.8,17.08,0.52,0.0
+Qwen3.5-9B,text (Recent-50),sketchpad + retriever,implicit,easy,25,9,0.36,0.4457,402.9,18.76,0.96,0.0
+Qwen3.5-9B,text (Recent-50),none,implicit,easy,25,10,0.4,0.48,81.6,13.2,0.0,0.00049
+Qwen3.5-9B,text (Recent-50),retriever,implicit,easy,25,13,0.52,0.5714,96.0,16.4,0.0,0.00083
+Qwen3.5-9B,text (Recent-50),sketchpad,implicit,easy,25,6,0.24,0.32,277.4,18.72,1.08,0.0013
+Qwen3.5-9B,none,sketchpad + retriever,implicit,easy,25,7,0.28,0.3486,771.9,19.76,10.68,0.00435
+Qwen3.5-9B,none,none,implicit,easy,25,2,0.08,0.1715,142.9,20.0,0.0,0.00028
+Qwen3.5-9B,none,retriever,implicit,easy,25,2,0.08,0.1657,332.0,20.0,0.8,0.0006
+Qwen3.5-9B,none,sketchpad,implicit,easy,25,5,0.2,0.2915,626.3,20.0,5.96,0.00026
+Qwen3.5-9B,multimodal (Recent-50),sketchpad + retriever,implicit,hard,25,3,0.12,0.68,444.4,17.48,2.12,0.08164
+Qwen3.5-9B,multimodal (Recent-50),none,implicit,hard,25,2,0.08,0.6571,86.4,12.48,0.0,0.00185
+Qwen3.5-9B,multimodal (Recent-50),retriever,implicit,hard,25,3,0.12,0.6914,163.4,14.2,0.2,0.00073
+Qwen3.5-9B,multimodal (Recent-50),sketchpad,implicit,hard,25,2,0.08,0.68,472.7,19.48,1.28,0.00093
+Qwen3.5-9B,text (Recent-50),sketchpad + retriever,implicit,hard,25,3,0.12,0.7029,498.4,18.36,2.68,0.00265
+Qwen3.5-9B,text (Recent-50),none,implicit,hard,25,0,0.0,0.6457,130.3,15.76,0.0,0.00123
+Qwen3.5-9B,text (Recent-50),retriever,implicit,hard,25,1,0.04,0.6629,198.0,15.84,0.16,0.0004
+Qwen3.5-9B,text (Recent-50),sketchpad,implicit,hard,25,1,0.04,0.6743,563.6,19.0,1.16,7e-05
+Qwen3.5-9B,none,sketchpad + retriever,implicit,hard,25,5,0.2,0.7086,506.8,17.96,21.12,0.00095
+Qwen3.5-9B,none,none,implicit,hard,25,2,0.08,0.6686,333.7,16.88,0.0,0.00012
+Qwen3.5-9B,none,retriever,implicit,hard,25,3,0.12,0.6571,525.6,19.24,0.92,0.0
+Qwen3.5-9B,none,sketchpad,implicit,hard,25,5,0.2,0.7028,786.1,19.16,20.4,0.00097
+Qwen3.5-9B,multimodal (Recent-50),sketchpad + retriever,implicit,medium,25,9,0.36,0.6172,300.8,17.6,1.32,0.00253
+Qwen3.5-9B,multimodal (Recent-50),none,implicit,medium,25,4,0.16,0.4743,49.1,13.0,0.0,0.00326
+Qwen3.5-9B,multimodal (Recent-50),retriever,implicit,medium,25,10,0.4,0.6229,79.6,16.8,0.0,0.00201
+Qwen3.5-9B,multimodal (Recent-50),sketchpad,implicit,medium,25,7,0.28,0.5772,311.6,18.88,0.76,0.00128
+Qwen3.5-9B,text (Recent-50),sketchpad + retriever,implicit,medium,25,5,0.2,0.5143,445.4,19.08,2.44,0.00054
+Qwen3.5-9B,text (Recent-50),none,implicit,medium,25,6,0.24,0.5314,45.2,12.12,0.0,0.00089
+Qwen3.5-9B,text (Recent-50),retriever,implicit,medium,25,5,0.2,0.5029,95.6,15.48,0.08,0.0
+Qwen3.5-9B,text (Recent-50),sketchpad,implicit,medium,25,3,0.12,0.4629,480.8,18.24,0.6,0.00042
+Qwen3.5-9B,none,sketchpad + retriever,implicit,medium,25,4,0.16,0.4972,645.2,19.44,13.72,0.00093
+Qwen3.5-9B,none,none,implicit,medium,25,2,0.08,0.4114,171.7,20.0,0.0,0.00023
+Qwen3.5-9B,none,retriever,implicit,medium,25,4,0.16,0.4571,510.1,19.68,0.48,0.00047
+Qwen3.5-9B,none,sketchpad,implicit,medium,25,4,0.16,0.4686,628.8,18.76,12.36,0.00057
+Gemma-4-26B-A4B,multimodal (Recent-50),sketchpad + retriever,explicit,easy,25,7,0.28,0.3543,884.0,20.0,4.6,0.12895
+Gemma-4-26B-A4B,multimodal (Recent-50),none,explicit,easy,25,7,0.28,0.3715,457.0,20.0,0.0,0.15492
+Gemma-4-26B-A4B,multimodal (Recent-50),retriever,explicit,easy,25,6,0.24,0.3257,1094.3,20.0,4.6,0.12607
+Gemma-4-26B-A4B,multimodal (Recent-50),sketchpad,explicit,easy,25,7,0.28,0.3486,753.6,20.0,2.84,0.112
+Gemma-4-26B-A4B,text (Recent-50),sketchpad + retriever,explicit,easy,25,13,0.52,0.5772,753.7,20.0,10.52,0.0535
+Gemma-4-26B-A4B,text (Recent-50),none,explicit,easy,25,6,0.24,0.3257,483.4,20.0,0.0,0.00496
+Gemma-4-26B-A4B,text (Recent-50),retriever,explicit,easy,25,6,0.24,0.3143,949.9,20.0,6.56,0.00505
+Gemma-4-26B-A4B,text (Recent-50),sketchpad,explicit,easy,25,7,0.28,0.3543,673.0,20.0,5.68,0.03816
+Gemma-4-26B-A4B,none,sketchpad + retriever,explicit,easy,25,8,0.32,0.4,749.2,19.68,13.0,0.00416
+Gemma-4-26B-A4B,none,none,explicit,easy,25,6,0.24,0.3257,1050.5,19.96,0.0,0.00027
+Gemma-4-26B-A4B,none,retriever,explicit,easy,25,5,0.2,0.2915,937.2,19.96,0.6,0.00043
+Gemma-4-26B-A4B,none,sketchpad,explicit,easy,25,13,0.52,0.5714,689.9,19.96,17.52,0.00429
+Gemma-4-26B-A4B,multimodal (Recent-50),sketchpad + retriever,explicit,hard,25,2,0.08,0.6514,928.5,19.72,9.32,0.08987
+Gemma-4-26B-A4B,multimodal (Recent-50),none,explicit,hard,25,4,0.16,0.68,727.6,20.0,0.0,0.10153
+Gemma-4-26B-A4B,multimodal (Recent-50),retriever,explicit,hard,25,6,0.24,0.7086,916.9,20.0,3.48,0.05588
+Gemma-4-26B-A4B,multimodal (Recent-50),sketchpad,explicit,hard,25,7,0.28,0.72,780.9,19.2,4.92,0.08237
+Gemma-4-26B-A4B,text (Recent-50),sketchpad + retriever,explicit,hard,25,7,0.28,0.7143,838.0,19.72,14.28,0.05313
+Gemma-4-26B-A4B,text (Recent-50),none,explicit,hard,25,6,0.24,0.7028,591.6,20.0,0.0,0.00331
+Gemma-4-26B-A4B,text (Recent-50),retriever,explicit,hard,25,6,0.24,0.72,752.9,20.0,1.96,0.00191
+Gemma-4-26B-A4B,text (Recent-50),sketchpad,explicit,hard,25,6,0.24,0.7143,694.8,19.92,6.64,0.03023
+Gemma-4-26B-A4B,none,sketchpad + retriever,explicit,hard,25,7,0.28,0.7314,678.8,19.4,17.04,0.00189
+Gemma-4-26B-A4B,none,none,explicit,hard,25,6,0.24,0.6971,1019.2,19.8,0.0,0.0002
+Gemma-4-26B-A4B,none,retriever,explicit,hard,25,5,0.2,0.6857,972.4,19.88,0.08,0.00115
+Gemma-4-26B-A4B,none,sketchpad,explicit,hard,25,11,0.44,0.7828,704.9,19.92,20.12,0.00272
+Gemma-4-26B-A4B,multimodal (Recent-50),sketchpad + retriever,explicit,medium,25,5,0.2,0.4743,888.0,20.0,6.0,0.10585
+Gemma-4-26B-A4B,multimodal (Recent-50),none,explicit,medium,25,6,0.24,0.5143,539.3,20.0,0.0,0.12587
+Gemma-4-26B-A4B,multimodal (Recent-50),retriever,explicit,medium,25,11,0.44,0.6286,997.4,19.96,4.2,0.08193
+Gemma-4-26B-A4B,multimodal (Recent-50),sketchpad,explicit,medium,25,4,0.16,0.4514,797.0,20.0,4.48,0.09099
+Gemma-4-26B-A4B,text (Recent-50),sketchpad + retriever,explicit,medium,25,8,0.32,0.5772,687.4,19.92,8.76,0.04923
+Gemma-4-26B-A4B,text (Recent-50),none,explicit,medium,25,8,0.32,0.5657,465.4,20.0,0.0,0.00404
+Gemma-4-26B-A4B,text (Recent-50),retriever,explicit,medium,25,8,0.32,0.5772,759.0,20.0,4.52,0.00453
+Gemma-4-26B-A4B,text (Recent-50),sketchpad,explicit,medium,25,8,0.32,0.56,625.2,20.0,8.24,0.03442
+Gemma-4-26B-A4B,none,sketchpad + retriever,explicit,medium,25,10,0.4,0.6171,557.9,19.44,16.08,0.00186
+Gemma-4-26B-A4B,none,none,explicit,medium,25,2,0.08,0.4,1020.8,19.72,0.0,0.00043
+Gemma-4-26B-A4B,none,retriever,explicit,medium,25,2,0.08,0.4114,995.8,19.92,0.48,0.0006
+Gemma-4-26B-A4B,none,sketchpad,explicit,medium,25,11,0.44,0.6343,701.0,19.8,17.64,0.002
+Gemma-4-26B-A4B,multimodal (Recent-50),sketchpad + retriever,implicit,easy,25,5,0.2,0.28,975.8,20.0,2.24,0.23407
+Gemma-4-26B-A4B,multimodal (Recent-50),none,implicit,easy,25,6,0.24,0.32,702.7,20.0,0.0,0.37001
+Gemma-4-26B-A4B,multimodal (Recent-50),retriever,implicit,easy,25,4,0.16,0.2572,982.6,20.0,4.6,0.25484
+Gemma-4-26B-A4B,multimodal (Recent-50),sketchpad,implicit,easy,25,5,0.2,0.2686,966.6,19.88,0.52,0.18075
+Gemma-4-26B-A4B,text (Recent-50),sketchpad + retriever,implicit,easy,25,5,0.2,0.2629,926.6,19.96,4.8,0.02616
+Gemma-4-26B-A4B,text (Recent-50),none,implicit,easy,25,6,0.24,0.3372,664.2,20.0,0.0,0.0059
+Gemma-4-26B-A4B,text (Recent-50),retriever,implicit,easy,25,6,0.24,0.3429,819.5,20.0,7.72,0.00473
+Gemma-4-26B-A4B,text (Recent-50),sketchpad,implicit,easy,25,3,0.12,0.2343,850.7,19.96,1.08,0.0157
+Gemma-4-26B-A4B,none,sketchpad + retriever,implicit,easy,25,4,0.16,0.2457,1056.6,19.56,3.48,0.00144
+Gemma-4-26B-A4B,none,none,implicit,easy,25,3,0.12,0.2057,1004.4,19.44,0.0,0.0
+Gemma-4-26B-A4B,none,retriever,implicit,easy,25,1,0.04,0.1315,983.7,19.88,0.2,0.00028
+Gemma-4-26B-A4B,none,sketchpad,implicit,easy,25,4,0.16,0.2457,1058.7,19.84,3.8,0.00045
+Gemma-4-26B-A4B,multimodal (Recent-50),sketchpad + retriever,implicit,hard,25,3,0.12,0.6914,1090.7,19.96,2.44,0.17247
+Gemma-4-26B-A4B,multimodal (Recent-50),none,implicit,hard,25,3,0.12,0.68,917.7,20.0,0.0,0.35606
+Gemma-4-26B-A4B,multimodal (Recent-50),retriever,implicit,hard,25,2,0.08,0.6514,1053.6,20.0,2.08,0.19538
+Gemma-4-26B-A4B,multimodal (Recent-50),sketchpad,implicit,hard,25,1,0.04,0.6514,1092.5,19.92,0.68,0.15271
+Gemma-4-26B-A4B,text (Recent-50),sketchpad + retriever,implicit,hard,25,5,0.2,0.7028,1027.1,19.96,2.2,0.02403
+Gemma-4-26B-A4B,text (Recent-50),none,implicit,hard,25,3,0.12,0.6857,923.2,19.96,0.0,0.00537
+Gemma-4-26B-A4B,text (Recent-50),retriever,implicit,hard,25,4,0.16,0.6914,1038.4,20.0,1.4,0.00243
+Gemma-4-26B-A4B,text (Recent-50),sketchpad,implicit,hard,25,2,0.08,0.6628,1000.2,19.8,4.2,0.01424
+Gemma-4-26B-A4B,none,sketchpad + retriever,implicit,hard,25,2,0.08,0.6686,1058.6,19.28,4.44,0.00208
+Gemma-4-26B-A4B,none,none,implicit,hard,25,3,0.12,0.68,1044.0,19.08,0.0,0.00046
+Gemma-4-26B-A4B,none,retriever,implicit,hard,25,2,0.08,0.6628,1034.9,19.76,0.04,0.00031
+Gemma-4-26B-A4B,none,sketchpad,implicit,hard,25,1,0.04,0.6571,979.6,19.0,6.96,0.00094
+Gemma-4-26B-A4B,multimodal (Recent-50),sketchpad + retriever,implicit,medium,25,3,0.12,0.4572,1057.8,19.92,1.64,0.20693
+Gemma-4-26B-A4B,multimodal (Recent-50),none,implicit,medium,25,5,0.2,0.4972,833.7,20.0,0.0,0.38636
+Gemma-4-26B-A4B,multimodal (Recent-50),retriever,implicit,medium,25,4,0.16,0.4972,994.1,20.0,2.08,0.24441
+Gemma-4-26B-A4B,multimodal (Recent-50),sketchpad,implicit,medium,25,3,0.12,0.4629,1000.5,20.0,0.88,0.16535
+Gemma-4-26B-A4B,text (Recent-50),sketchpad + retriever,implicit,medium,25,3,0.12,0.4457,1021.7,20.0,4.28,0.03144
+Gemma-4-26B-A4B,text (Recent-50),none,implicit,medium,25,6,0.24,0.5314,771.3,19.96,0.0,0.00436
+Gemma-4-26B-A4B,text (Recent-50),retriever,implicit,medium,25,5,0.2,0.5029,916.8,20.0,2.28,0.00589
+Gemma-4-26B-A4B,text (Recent-50),sketchpad,implicit,medium,25,4,0.16,0.4743,904.4,19.96,3.56,0.01645
+Gemma-4-26B-A4B,none,sketchpad + retriever,implicit,medium,25,2,0.08,0.4343,1045.6,19.12,4.48,0.00138
+Gemma-4-26B-A4B,none,none,implicit,medium,25,3,0.12,0.4457,987.4,19.2,0.0,0.00012
+Gemma-4-26B-A4B,none,retriever,implicit,medium,25,3,0.12,0.4514,1051.2,19.84,0.12,0.00015
+Gemma-4-26B-A4B,none,sketchpad,implicit,medium,25,5,0.2,0.4743,1004.7,19.56,4.8,0.00032
+GPT-6.1 Sol,multimodal (Recent-50),none,explicit,easy,25,25,1.0,1.0,194.8,20.0,0.0,0.0
+GPT-6.1 Sol,multimodal (Recent-50),none,explicit,hard,25,15,0.6,0.8629,688.0,20.0,0.0,0.0
+GPT-6.1 Sol,multimodal (Recent-50),none,explicit,medium,25,24,0.96,0.9714,282.1,20.0,0.0,0.0
+GPT-6.1 Sol,multimodal (Recent-50),none,implicit,easy,25,23,0.92,0.9314,226.3,20.0,0.0,0.0
+GPT-6.1 Sol,multimodal (Recent-50),none,implicit,hard,25,11,0.44,0.8229,784.6,20.0,0.0,0.0
+GPT-6.1 Sol,multimodal (Recent-50),none,implicit,medium,25,24,0.96,0.9771,226.6,20.0,0.0,0.0
+GPT-6.1 Sol,multimodal (Recent-50),sketchpad + retriever,explicit,easy,25,23,0.92,0.9314,216.6,19.32,37.2,0.0
+GPT-6.1 Sol,multimodal (Recent-50),sketchpad + retriever,explicit,hard,25,14,0.56,0.8514,638.4,20.0,73.8,0.0
+GPT-6.1 Sol,multimodal (Recent-50),sketchpad + retriever,explicit,medium,25,24,0.96,0.9771,231.2,20.0,36.72,0.0
+GPT-6.1 Sol,multimodal (Recent-50),sketchpad + retriever,implicit,easy,25,24,0.96,0.9657,350.6,20.0,79.24,0.00023
+GPT-6.1 Sol,multimodal (Recent-50),sketchpad + retriever,implicit,hard,25,11,0.44,0.8114,745.6,20.0,131.36,0.00011
+GPT-6.1 Sol,multimodal (Recent-50),sketchpad + retriever,implicit,medium,25,21,0.84,0.9086,240.9,20.0,68.72,0.0
+GPT-6.1 Sol,multimodal (Recent-50),retriever,explicit,easy,25,24,0.96,0.9657,145.0,20.0,17.72,0.0
+GPT-6.1 Sol,multimodal (Recent-50),retriever,explicit,hard,25,17,0.68,0.8857,664.0,19.68,104.76,0.0
+GPT-6.1 Sol,multimodal (Recent-50),retriever,explicit,medium,25,24,0.96,0.9771,263.7,20.0,36.68,0.0
+GPT-6.1 Sol,multimodal (Recent-50),retriever,implicit,easy,25,24,0.96,0.9657,195.6,20.0,40.08,0.0002
+GPT-6.1 Sol,multimodal (Recent-50),retriever,implicit,hard,25,11,0.44,0.8171,883.0,20.0,225.96,0.0
+GPT-6.1 Sol,multimodal (Recent-50),retriever,implicit,medium,25,24,0.96,0.9771,275.8,20.0,47.44,0.0
+GPT-6.1 Sol,multimodal (Recent-50),sketchpad,explicit,easy,25,24,0.96,0.9657,247.2,20.0,27.08,0.0
+GPT-6.1 Sol,multimodal (Recent-50),sketchpad,explicit,hard,25,14,0.56,0.8457,639.6,19.64,35.84,0.0
+GPT-6.1 Sol,multimodal (Recent-50),sketchpad,explicit,medium,25,24,0.96,0.9771,200.8,20.0,27.52,0.0
+GPT-6.1 Sol,multimodal (Recent-50),sketchpad,implicit,easy,25,24,0.96,0.9657,251.9,20.0,35.92,0.0
+GPT-6.1 Sol,multimodal (Recent-50),sketchpad,implicit,hard,25,10,0.4,0.8114,808.1,20.0,75.36,0.0
+GPT-6.1 Sol,multimodal (Recent-50),sketchpad,implicit,medium,25,23,0.92,0.9543,319.8,20.0,36.04,0.0
+GPT-6.1 Sol,text (Recent-50),none,explicit,easy,25,25,1.0,1.0,105.3,20.0,0.0,0.0
+GPT-6.1 Sol,text (Recent-50),none,explicit,hard,25,13,0.52,0.84,687.8,20.0,0.0,0.0
+GPT-6.1 Sol,text (Recent-50),none,explicit,medium,25,24,0.96,0.9771,219.7,20.0,0.0,0.0
+GPT-6.1 Sol,text (Recent-50),none,implicit,easy,25,23,0.92,0.9314,193.2,20.0,0.0,0.0
+GPT-6.1 Sol,text (Recent-50),none,implicit,hard,25,13,0.52,0.8514,852.4,20.0,0.0,0.0
+GPT-6.1 Sol,text (Recent-50),none,implicit,medium,25,23,0.92,0.9543,212.1,20.0,0.0,0.0
+GPT-6.1 Sol,text (Recent-50),sketchpad + retriever,explicit,easy,25,23,0.92,0.9314,154.8,19.28,30.0,0.0
+GPT-6.1 Sol,text (Recent-50),sketchpad + retriever,explicit,hard,25,14,0.56,0.8629,605.8,20.0,68.08,7e-05
+GPT-6.1 Sol,text (Recent-50),sketchpad + retriever,explicit,medium,25,23,0.92,0.9543,236.9,20.0,40.48,0.00017
+GPT-6.1 Sol,text (Recent-50),sketchpad + retriever,implicit,easy,25,23,0.92,0.9314,259.1,20.0,58.72,0.00046
+GPT-6.1 Sol,text (Recent-50),sketchpad + retriever,implicit,hard,25,14,0.56,0.8514,805.3,20.0,176.52,0.0001
+GPT-6.1 Sol,text (Recent-50),sketchpad + retriever,implicit,medium,25,23,0.92,0.9543,255.4,20.0,65.96,0.00016
+GPT-6.1 Sol,text (Recent-50),retriever,explicit,easy,25,25,1.0,1.0,207.0,20.0,29.96,0.0
+GPT-6.1 Sol,text (Recent-50),retriever,explicit,hard,25,15,0.6,0.8629,694.9,20.0,113.16,6e-05
+GPT-6.1 Sol,text (Recent-50),retriever,explicit,medium,25,24,0.96,0.9771,258.9,20.0,41.2,0.0
+GPT-6.1 Sol,text (Recent-50),retriever,implicit,easy,25,23,0.92,0.9314,169.6,20.0,40.48,0.00047
+GPT-6.1 Sol,text (Recent-50),retriever,implicit,hard,25,9,0.36,0.8057,905.4,20.0,262.48,0.0
+GPT-6.1 Sol,text (Recent-50),retriever,implicit,medium,25,24,0.96,0.9771,232.7,20.0,38.04,0.0
+GPT-6.1 Sol,text (Recent-50),sketchpad,explicit,easy,25,25,1.0,1.0,307.9,20.0,32.92,0.0
+GPT-6.1 Sol,text (Recent-50),sketchpad,explicit,hard,25,15,0.6,0.8686,569.0,20.0,32.36,0.0
+GPT-6.1 Sol,text (Recent-50),sketchpad,explicit,medium,25,23,0.92,0.9543,275.6,20.0,28.76,0.0
+GPT-6.1 Sol,text (Recent-50),sketchpad,implicit,easy,25,25,1.0,1.0,217.8,20.0,34.6,0.0
+GPT-6.1 Sol,text (Recent-50),sketchpad,implicit,hard,25,11,0.44,0.8057,746.0,20.0,67.72,0.0
+GPT-6.1 Sol,text (Recent-50),sketchpad,implicit,medium,25,24,0.96,0.9771,345.6,20.0,38.4,0.0
+GPT-6.1 Sol,none,none,explicit,easy,25,10,0.4,0.4743,1143.9,20.0,0.0,0.0
+GPT-6.1 Sol,none,none,explicit,hard,25,9,0.36,0.7428,1138.3,20.0,0.0,0.0
+GPT-6.1 Sol,none,none,explicit,medium,25,10,0.4,0.6114,1157.6,20.0,0.0,0.0
+GPT-6.1 Sol,none,none,implicit,easy,25,4,0.16,0.2172,1199.7,20.0,0.0,0.0001
+GPT-6.1 Sol,none,none,implicit,hard,25,4,0.16,0.6971,1199.7,20.0,0.0,0.0
+GPT-6.1 Sol,none,none,implicit,medium,25,5,0.2,0.4743,1199.4,20.0,0.0,0.0
+GPT-6.1 Sol,none,sketchpad + retriever,explicit,easy,25,24,0.96,0.9657,477.1,20.0,92.32,0.0
+GPT-6.1 Sol,none,sketchpad + retriever,explicit,hard,25,13,0.52,0.8343,880.0,20.0,112.92,0.0
+GPT-6.1 Sol,none,sketchpad + retriever,explicit,medium,25,22,0.88,0.9257,616.8,20.0,82.92,6e-05
+GPT-6.1 Sol,none,sketchpad + retriever,implicit,easy,25,22,0.88,0.8914,617.6,20.0,179.44,6e-05
+GPT-6.1 Sol,none,sketchpad + retriever,implicit,hard,25,8,0.32,0.7714,886.6,20.0,224.44,5e-05
+GPT-6.1 Sol,none,sketchpad + retriever,implicit,medium,25,22,0.88,0.9257,764.2,20.0,248.68,5e-05
+GPT-6.1 Sol,none,retriever,explicit,easy,25,12,0.48,0.5314,777.8,20.0,591.8,0.0
+GPT-6.1 Sol,none,retriever,explicit,hard,25,8,0.32,0.7314,608.6,20.0,417.8,0.0
+GPT-6.1 Sol,none,retriever,explicit,medium,25,6,0.24,0.4914,587.7,20.0,417.52,0.0
+GPT-6.1 Sol,none,retriever,implicit,easy,25,1,0.04,0.1315,259.2,20.0,183.56,0.0
+GPT-6.1 Sol,none,retriever,implicit,hard,25,2,0.08,0.6628,256.9,20.0,162.16,0.0
+GPT-6.1 Sol,none,retriever,implicit,medium,25,3,0.12,0.4514,236.5,20.0,157.64,0.00017
+GPT-6.1 Sol,none,sketchpad,explicit,easy,25,24,0.96,0.9657,543.5,20.0,32.0,7e-05
+GPT-6.1 Sol,none,sketchpad,explicit,hard,25,12,0.48,0.8171,811.2,20.0,35.4,0.0
+GPT-6.1 Sol,none,sketchpad,explicit,medium,25,22,0.88,0.92,598.6,20.0,27.08,7e-05
+GPT-6.1 Sol,none,sketchpad,implicit,easy,25,24,0.96,0.9657,654.0,20.0,81.64,0.0
+GPT-6.1 Sol,none,sketchpad,implicit,hard,25,8,0.32,0.7657,1045.0,20.0,84.04,0.0
+GPT-6.1 Sol,none,sketchpad,implicit,medium,25,23,0.92,0.9543,561.1,20.0,66.48,7e-05
+Claude Opus 5.5,multimodal (Recent-50),none,explicit,easy,25,25,1.0,1.0,38.1,19.24,0.0,0.0063
+Claude Opus 5.5,multimodal (Recent-50),none,explicit,hard,25,14,0.56,0.84,148.4,17.52,0.0,0.00755
+Claude Opus 5.5,multimodal (Recent-50),none,explicit,medium,25,24,0.96,0.9714,44.4,18.88,0.0,0.0081
+Claude Opus 5.5,multimodal (Recent-50),none,implicit,easy,25,25,1.0,1.0,31.7,20.0,0.0,0.00631
+Claude Opus 5.5,multimodal (Recent-50),none,implicit,hard,25,11,0.44,0.8114,106.5,18.88,0.0,0.00789
+Claude Opus 5.5,multimodal (Recent-50),none,implicit,medium,25,22,0.88,0.9314,68.7,19.52,0.0,0.00524
+Claude Opus 5.5,multimodal (Recent-50),sketchpad + retriever,explicit,easy,25,25,1.0,1.0,42.2,19.72,2.88,0.0
+Claude Opus 5.5,multimodal (Recent-50),sketchpad + retriever,explicit,hard,25,16,0.64,0.88,326.6,19.64,18.88,0.00012
+Claude Opus 5.5,multimodal (Recent-50),sketchpad + retriever,explicit,medium,25,24,0.96,0.9771,63.3,19.28,3.92,0.0
+Claude Opus 5.5,multimodal (Recent-50),sketchpad + retriever,implicit,easy,25,24,0.96,0.9657,50.7,19.68,3.6,0.0
+Claude Opus 5.5,multimodal (Recent-50),sketchpad + retriever,implicit,hard,25,14,0.56,0.8514,137.3,19.16,12.8,0.0
+Claude Opus 5.5,multimodal (Recent-50),sketchpad + retriever,implicit,medium,25,23,0.92,0.9543,49.5,19.52,7.24,0.0
+Claude Opus 5.5,multimodal (Recent-50),retriever,explicit,easy,25,25,1.0,1.0,37.8,19.16,0.24,0.01589
+Claude Opus 5.5,multimodal (Recent-50),retriever,explicit,hard,25,14,0.56,0.84,220.4,19.4,5.24,0.01488
+Claude Opus 5.5,multimodal (Recent-50),retriever,explicit,medium,25,23,0.92,0.9486,49.8,18.68,1.12,0.01685
+Claude Opus 5.5,multimodal (Recent-50),retriever,implicit,easy,25,25,1.0,1.0,48.7,19.32,2.08,0.01643
+Claude Opus 5.5,multimodal (Recent-50),retriever,implicit,hard,25,15,0.6,0.8629,90.3,19.6,3.2,0.00842
+Claude Opus 5.5,multimodal (Recent-50),retriever,implicit,medium,25,22,0.88,0.9257,77.3,19.52,3.36,0.02328
+Claude Opus 5.5,multimodal (Recent-50),sketchpad,explicit,easy,25,25,1.0,1.0,41.9,19.16,2.2,0.0
+Claude Opus 5.5,multimodal (Recent-50),sketchpad,explicit,hard,25,15,0.6,0.8686,312.8,18.96,17.56,0.00026
+Claude Opus 5.5,multimodal (Recent-50),sketchpad,explicit,medium,25,24,0.96,0.9714,71.5,20.0,4.0,0.0
+Claude Opus 5.5,multimodal (Recent-50),sketchpad,implicit,easy,25,24,0.96,0.9657,38.2,20.0,6.48,0.0
+Claude Opus 5.5,multimodal (Recent-50),sketchpad,implicit,hard,25,14,0.56,0.8514,113.5,18.76,12.64,0.0
+Claude Opus 5.5,multimodal (Recent-50),sketchpad,implicit,medium,25,24,0.96,0.9771,51.6,19.16,6.84,0.0
+Claude Opus 5.5,text (Recent-50),none,explicit,easy,25,25,1.0,1.0,33.4,19.24,0.0,0.00359
+Claude Opus 5.5,text (Recent-50),none,explicit,hard,25,14,0.56,0.8457,173.8,18.04,0.0,0.00852
+Claude Opus 5.5,text (Recent-50),none,explicit,medium,25,23,0.92,0.9486,51.1,18.28,0.0,0.01096
+Claude Opus 5.5,text (Recent-50),none,implicit,easy,25,24,0.96,0.9657,37.9,19.32,0.0,0.00106
+Claude Opus 5.5,text (Recent-50),none,implicit,hard,25,12,0.48,0.8229,128.9,20.0,0.0,0.01366
+Claude Opus 5.5,text (Recent-50),none,implicit,medium,25,22,0.88,0.9314,44.8,20.0,0.0,0.03482
+Claude Opus 5.5,text (Recent-50),sketchpad + retriever,explicit,easy,25,25,1.0,1.0,43.1,20.0,2.24,0.00093
+Claude Opus 5.5,text (Recent-50),sketchpad + retriever,explicit,hard,25,17,0.68,0.8857,336.0,19.12,16.68,0.0006
+Claude Opus 5.5,text (Recent-50),sketchpad + retriever,explicit,medium,25,24,0.96,0.9771,64.6,19.4,3.64,0.0
+Claude Opus 5.5,text (Recent-50),sketchpad + retriever,implicit,easy,25,25,1.0,1.0,34.1,19.32,3.72,0.0
+Claude Opus 5.5,text (Recent-50),sketchpad + retriever,implicit,hard,25,11,0.44,0.8171,122.6,19.6,13.8,0.0
+Claude Opus 5.5,text (Recent-50),sketchpad + retriever,implicit,medium,25,22,0.88,0.9314,62.9,19.52,5.52,0.0
+Claude Opus 5.5,text (Recent-50),retriever,explicit,easy,25,25,1.0,1.0,43.6,19.16,0.4,0.07163
+Claude Opus 5.5,text (Recent-50),retriever,explicit,hard,25,12,0.48,0.8057,226.2,18.84,5.0,0.04015
+Claude Opus 5.5,text (Recent-50),retriever,explicit,medium,25,23,0.92,0.9486,55.6,19.28,1.16,0.09719
+Claude Opus 5.5,text (Recent-50),retriever,implicit,easy,25,25,1.0,1.0,43.6,20.0,0.88,0.15046
+Claude Opus 5.5,text (Recent-50),retriever,implicit,hard,25,12,0.48,0.8343,86.3,19.04,3.4,0.01066
+Claude Opus 5.5,text (Recent-50),retriever,implicit,medium,25,22,0.88,0.9314,67.0,19.52,2.2,0.02449
+Claude Opus 5.5,text (Recent-50),sketchpad,explicit,easy,25,25,1.0,1.0,39.8,20.0,1.6,0.0
+Claude Opus 5.5,text (Recent-50),sketchpad,explicit,hard,25,14,0.56,0.8343,276.6,18.8,18.2,0.00043
+Claude Opus 5.5,text (Recent-50),sketchpad,explicit,medium,25,23,0.92,0.9486,59.1,19.4,3.52,0.0
+Claude Opus 5.5,text (Recent-50),sketchpad,implicit,easy,25,25,1.0,1.0,36.6,20.0,4.76,0.0
+Claude Opus 5.5,text (Recent-50),sketchpad,implicit,hard,25,12,0.48,0.8286,108.3,17.8,11.72,0.0
+Claude Opus 5.5,text (Recent-50),sketchpad,implicit,medium,25,23,0.92,0.9543,57.3,19.52,6.0,0.0
+Claude Opus 5.5,none,none,explicit,easy,25,16,0.64,0.6914,572.4,19.44,0.0,0.01132
+Claude Opus 5.5,none,none,explicit,hard,25,11,0.44,0.7714,563.6,18.36,0.0,0.00483
+Claude Opus 5.5,none,none,explicit,medium,25,16,0.64,0.7486,642.3,18.68,0.0,0.02771
+Claude Opus 5.5,none,none,implicit,easy,25,6,0.24,0.3086,887.2,19.68,0.0,0.00041
+Claude Opus 5.5,none,none,implicit,hard,25,5,0.2,0.6914,785.4,20.0,0.0,0.00341
+Claude Opus 5.5,none,none,implicit,medium,25,9,0.36,0.6057,819.0,20.0,0.0,0.00029
+Claude Opus 5.5,none,sketchpad + retriever,explicit,easy,25,25,1.0,1.0,69.2,19.24,18.48,0.0
+Claude Opus 5.5,none,sketchpad + retriever,explicit,hard,25,13,0.52,0.8229,397.5,18.96,32.68,0.0
+Claude Opus 5.5,none,sketchpad + retriever,explicit,medium,25,23,0.92,0.9486,105.8,20.0,21.84,0.0
+Claude Opus 5.5,none,sketchpad + retriever,implicit,easy,25,23,0.92,0.9314,62.6,19.12,19.2,0.0
+Claude Opus 5.5,none,sketchpad + retriever,implicit,hard,25,12,0.48,0.8286,206.5,19.2,29.68,0.0
+Claude Opus 5.5,none,sketchpad + retriever,implicit,medium,25,23,0.92,0.9543,94.6,20.0,24.48,0.0
+Claude Opus 5.5,none,retriever,explicit,easy,25,23,0.92,0.9314,102.2,19.84,31.28,0.00039
+Claude Opus 5.5,none,retriever,explicit,hard,25,11,0.44,0.7886,346.7,19.76,104.84,0.00185
+Claude Opus 5.5,none,retriever,explicit,medium,25,19,0.76,0.8457,136.0,19.2,47.2,0.00176
+Claude Opus 5.5,none,retriever,implicit,easy,25,19,0.76,0.7886,132.8,20.0,64.04,0.00211
+Claude Opus 5.5,none,retriever,implicit,hard,25,7,0.28,0.7429,245.8,19.6,92.44,0.00472
+Claude Opus 5.5,none,retriever,implicit,medium,25,16,0.64,0.7886,149.6,19.52,62.52,0.00027
+Claude Opus 5.5,none,sketchpad,explicit,easy,25,25,1.0,1.0,79.0,19.76,17.36,0.0
+Claude Opus 5.5,none,sketchpad,explicit,hard,25,13,0.52,0.8286,369.8,19.24,29.96,0.00011
+Claude Opus 5.5,none,sketchpad,explicit,medium,25,24,0.96,0.9771,98.8,19.96,20.2,0.0
+Claude Opus 5.5,none,sketchpad,implicit,easy,25,25,1.0,1.0,80.0,19.32,18.76,0.0
+Claude Opus 5.5,none,sketchpad,implicit,hard,25,11,0.44,0.8114,194.2,17.76,21.64,0.0
+Claude Opus 5.5,none,sketchpad,implicit,medium,25,22,0.88,0.9314,101.3,20.0,21.88,0.0

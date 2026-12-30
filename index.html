@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DunphyBench: Toward Long-Horizon Embodied Decision-Making with Multimodal Memory Management</title>
+<meta name="description" content="Can an embodied agent explore twenty houses, keep the evidence straight, and choose the one home that fits? A benchmark, an analysis of ten VLMs, and MeMento.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/chakra-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="assets/runs/runs.js" defer></script><script src="assets/results.js" defer></script><script src="assets/benchmark.js" defer></script><script src="app.js" defer></script><script src="hero.js" type="module"></script>
+</head>
+<body>
+<nav id="rail" aria-label="Sections">
+ <a class="mark" href="#task">DunphyBench</a>
+ <a href="#task"><b>01</b>Task</a><a href="#benchmark"><b>02</b>Benchmark</a><a href="#finding"><b>03</b>Finding</a><a href="#diagnosis"><b>04</b>Diagnosis</a><a href="#memento"><b>05</b>MeMento</a><a href="#recordings"><b>06</b>Recordings</a>
+ <a class="out" href="https://huggingface.co/datasets/bx6d/dunphybench-eval">Dataset</a>
+</nav>
+
+<header id="task">
+ <div id="stage"><canvas id="scene" tabindex="-1" aria-label="The twenty candidate houses of one session. Click a house to check it, double-click to walk inside."></canvas>
+<div id="hud" hidden><button id="exit" type="button">← All houses</button><p id="hud-room"></p><button id="judge" type="button">Check this house</button><p class="hint">Drag to look. Click the floor or use WASD to walk. Esc to leave.</p></div></div>
+ <div class="intro">
+  <a class="badge" href="#benchmark"><span class="badge-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 11 12 4l8.5 7"/><path d="M6 9.5V20h12V9.5"/><path d="m9.5 14.5 2 2 3.5-4"/></svg></span><b>DunphyBench</b><span class="badge-go" aria-hidden="true">→</span></a>
+  <h1>Toward Long-Horizon Embodied Decision-Making with <em>Multimodal Memory Management</em></h1>
+  <p class="lede">Tour twenty houses, pick the one that meets all seven requirements. The best models manage 60%. Humans reach 95%.</p>
+  <ul class="stats"><li><b>1,200</b>steps</li><li><b>18,000</b>sessions</li></ul>
+ </div>
+ <aside id="ledger" aria-label="Your judgments, one per house and requirement">
+  <div class="ledger-head"><p id="reply" aria-live="polite">Click a house to check it.</p></div>
+  <ol id="brief"></ol>
+  <div id="grid" role="group" aria-label="Houses by requirements"></div>
+  <button id="walk" class="walk" type="button" hidden></button>
+<p id="tally">0 of 20 checked</p><button id="again" class="link" hidden>Start over</button>
+ </aside>
+</header>
+
+<main>
+<section id="benchmark" class="chapter">
+ <div class="head"><b>02</b><h2>A decision that can be scored</h2><p>Exactly one house meets all seven requirements.</p></div>
+ <div class="tabs" role="tablist" aria-label="Design choices">
+  <button role="tab" aria-selected="true" data-tab="verify"><b>1</b>Verifiable requirements</button>
+  <button role="tab" aria-selected="false" data-tab="tracks"><b>2</b>Explicit and implicit</button>
+  <button role="tab" aria-selected="false" data-tab="tiers"><b>3</b>Near-miss distractors</button>
+ </div>
+ <div class="panel" data-panel="verify">
+  <p class="note">Each requirement is one checkable predicate. Instance <code>exp_0006</code>.</p>
+  <ol id="verify-list" class="specs"></ol>
+ </div>
+ <div class="panel" data-panel="tracks" hidden>
+  <p class="note">Lifestyle statements hide the predicate. Click one to reveal it.</p>
+  <ol id="implicit-list" class="decode"></ol>
+ </div>
+ <div class="panel" data-panel="tiers" hidden>
+  <div class="tier-bar"><div class="seg" role="group" aria-label="Distractor tier" id="tier-seg"></div><p id="tier-note" class="note"></p></div>
+  <div id="tier-grid" class="matrix"></div>
+  <p class="caption">Same right house, 19 distractors per tier. Filled: requirement met.</p>
+ </div>
+ <ol class="pipeline" aria-label="How an instance is built">
+  <li><b>Extract</b>house features</li>
+  <li><b>Sample</b>a right house</li>
+  <li><b>Write</b>7 requirements</li>
+  <li><b>Verify</b>on every house</li>
+  <li><b>Tier</b>the distractors</li>
+ </ol>
+</section>
+
+<section id="finding" class="chapter">
+ <div class="head"><b>03</b><h2>Near misses defeat the strongest models</h2><p>Hard tier: every distractor meets 4 or 5 of 7 requirements.</p></div>
+ <figure class="fig">
+  <div class="fig-top"><div class="seg" role="group" aria-label="Track" id="track-seg"></div><p class="legend"><i class="d-mean"></i>mean of 12 settings <i class="d-best"></i>best setting <i class="d-human"></i>humans, no tools</p></div>
+  <ol id="fgda" class="dumbbells"></ol>
+  <figcaption id="fgda-cap"></figcaption>
+ </figure>
+ <div class="pair-figs">
+  <figure class="fig"><h3>The difficulty is the near misses</h3><svg id="slope" viewBox="0 0 420 260" role="img" aria-label="Accuracy by distractor tier"></svg><figcaption>All models and settings.</figcaption></figure>
+  <figure class="fig"><h3>More candidates, harder decisions</h3><div class="facts"><p><b>68.5%</b>with 4 distractors</p><p><b>51.9%</b>with 19 distractors</p><p><b>&lt;4 pts</b>change from 7 to 35 requirements</p></div><figcaption>Qwen3.8-27B, from the paper.</figcaption></figure>
+ </div>
+ <figure class="fig">
+  <div class="fig-top"><h3>All 120 configurations</h3><div class="seg" role="group" aria-label="Tier" id="heat-seg"></div></div>
+  <div id="heat" class="heat"></div>
+  <figcaption id="heat-cap">Hover a cell for counts.</figcaption>
+ </figure>
+</section>
+
+<section id="diagnosis" class="chapter">
+ <div class="head"><b>04</b><h2>The bottleneck is memory management</h2><p>Agents see the evidence, then lose it.</p></div>
+ <div class="claims">
+  <figure class="fig claim"><h3><b>a</b>Retained evidence decides</h3><ol id="gain" class="dumbbells small"></ol><figcaption>No memory vs a recency window, no tools.</figcaption></figure>
+  <figure class="fig claim"><h3><b>b</b>Tools help mostly when memory is missing</h3><div id="tools" class="groups"></div><figcaption>Mean gain per tool, by memory setting.</figcaption></figure>
+  <figure class="fig claim"><h3><b>c</b>Longer histories saturate</h3><svg id="window" viewBox="0 0 420 220" role="img" aria-label="Accuracy by recency window length"></svg><figcaption>Steps kept in the window. Qwen3.8-27B, from the paper.</figcaption></figure>
+  <figure class="fig claim"><h3><b>d</b>The deciding evidence was already there</h3><div class="seg" role="group" aria-label="Models" id="where-seg"></div><div id="where" class="stack"></div><figcaption id="where-cap"></figcaption></figure>
+ </div>
+ <blockquote class="callout"><p>With perfect evidence states, the same frozen model reaches</p><b>96.0%</b></blockquote>
+ <div class="sub"><h3>Same model, same houses, with and without memory</h3><p>Teal block: the right house. Outline: the chosen one.</p></div>
+ <div id="pair-list"></div>
+</section>
+
+<section id="memento" class="chapter">
+ <div class="head"><b>05</b><h2>MeMento: one evidence token per house and requirement</h2><p>Memory that grows with houses, not steps.</p></div>
+ <ol class="stages" id="stages">
+  <li><button aria-pressed="true" data-stage="0"><b>Select</b><span>Keep five key frames.</span></button></li>
+  <li><button aria-pressed="false" data-stage="1"><b>Integrate</b><span>Judge each requirement.</span></button></li>
+  <li><button aria-pressed="false" data-stage="2"><b>Organize</b><span>One token per requirement.</span></button></li>
+ </ol>
+ <figure class="fig token-demo">
+  <div class="fig-top"><h3>A house’s memory row</h3><label class="conf">Confidence <input id="conf" type="range" min="25" max="100" value="85"><output id="conf-out">85%</output></label></div>
+  <div id="tokens" class="tokens"></div>
+  <p id="token-eq" class="eq"></p>
+  <figcaption>Illustrative states for house H. Click a token to change it. <span class="k-unchecked">unchecked</span>, <span class="k-confirmed">confirmed</span>, <span class="k-excluded">excluded</span>, <span class="k-doubtful">doubtful</span>.</figcaption>
+ </figure>
+ <div class="mem-results">
+  <figure class="fig"><h3>Against memory baselines</h3><table id="mem-table" class="table"></table><figcaption>Qwen3.8-27B, two runs. Whole log run 2: 139 sessions that fit 32k.</figcaption></figure>
+  <figure class="fig"><h3>Across backbones</h3><ol id="bb" class="dumbbells small"></ol><figcaption>No memory, Recent-50, MeMento.</figcaption>
+   <h3 class="gap">What makes it work</h3><ol id="ablation" class="bars"></ol><figcaption>Dashed: MeMento, same batch.</figcaption></figure>
+ </div>
+ <ul class="headroom"><li><b>96.0%</b>oracle evidence states</li><li><b>86%</b>of MeMento’s states agree with ground truth</li><li><b>83.7%</b>of requirement questions about left houses answered</li><li><b>0.8 s</b>one prefill per left house</li></ul>
+</section>
+
+<section id="recordings" class="chapter">
+ <div class="head"><b>06</b><h2>Watch the agents search</h2><p>Sixteen sessions, with the agent’s own notes.</p></div>
+ <div id="player"><div class="screen"><video id="video" controls playsinline muted preload="metadata"></video><div id="track"></div></div>
+  <div class="side"><h3 id="p-name"></h3><p id="p-line"></p><dl id="info"></dl><ol id="talk"></ol></div></div>
+ <div class="seg" role="group" aria-label="Filter recordings" id="run-seg"></div>
+ <table id="runs" class="table runs"></table>
+</section>
+</main>
+<footer>DunphyBench. Houses from ProcTHOR-10K (AI2, Apache 2.0). <a href="https://huggingface.co/datasets/bx6d/dunphybench-eval">Eval dataset</a>. Results from the <a href="https://huggingface.co/datasets/bx6d/dunphybench-agent-runs">agent runs</a>. Chakra Petch, OFL.</footer>
+<noscript><p class="noscript">Enable JavaScript to explore the houses, results and recordings.</p></noscript>
+</body></html>
